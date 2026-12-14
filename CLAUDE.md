@@ -44,8 +44,8 @@ This picks up from an earlier Claude chat that built and restyled the site. A pr
 - **Signature device**: arch frames (`.arch`, Greek arches) and circle frames (`.round`, Japanese round windows) on photos, plus a faint seigaiha wave pattern (`--wave`) on plum bands. This was Claude's design choice, not Moxie's, so Bob may want to check she's happy with it.
 - **Layout checks** done so far: 390px phone, 800px tablet and 1280px desktop, light and dark, no sideways scroll, no script errors. Phones get a full-screen nav overlay below 940px, full-width menu photos below 600px, and a sticky section chip bar on the menu.
 
-## Still needed from Moxie (ask Bob, one item when you reach it)
-1. **Future development potential** of the area (rubric asks for it; placeholder in the Location rationale). Claude drafted text with sources for Bob on 2026-12-14 (Athens airport's record 2025 traffic, Metro Line 4, the Stadiou/Panepistimiou redevelopment); add it only once Bob approves it.
+## Still needed from Moxie
+Nothing: every rubric item on the site is filled in (restaurant design is a separate presentation).
 
 ## Settled (don't reopen)
 - **Restaurant design**: a separate presentation, not on the site. Don't add an Our space page back.
@@ -59,6 +59,8 @@ This picks up from an earlier Claude chat that built and restyled the site. A pr
 - **Vegan options** (Bob): the Greek salad and Greek pasta salad keep feta as standard and can be ordered with a vegan feta substitute instead. Everything else in both is already vegan.
 - **Purin description** and **pasta salad ingredients**: from Bob.
 - **Street**: Leof. Vasilissis Amalias.
+- **Future development potential**: Claude's draft, approved by Bob, in the Location rationale, with two added sources (Elliniko Metro's Line 4A leaflet, Proto Thema 23 July 2026).
+- **Contact**: info@meratoki.gr and 1-800-555-0123 (a fictional number from the 555-01xx range, at Bob's request for a fake 1-800 number), in the footer and under the address on the Location page.
 - **Photos**: every dish has one. Bob sent the takoyaki, stuffed chicken and Greek salad photos; the salad (a class photo) is cropped to the bowl. All three were resized to 900px and saved without metadata.
 
 ## Review notes (settled, don't raise again)
@@ -69,4 +71,4 @@ This picks up from an earlier Claude chat that built and restyled the site. A pr
 ## Rubric status
 - **Done and visible**: name; logo; consistent brand elements; menu layout, section headings, ingredients and photos for every item; pricing in euros; burger, pasta, soup, salad, appetizer, dessert, drink, gluten-free, keto, vegan and kids' items; bread service photo and description; service standards, greeting, server script, protocols, special touches; location rationale and demographics with sources; map with a marker on Leof. Vasilissis Amalias; vision, mission, core values, motto; uniforms and the apron greens.
 - **Covered elsewhere**: restaurant design (22 points), in Moxie's separate presentation.
-- **Waiting on Moxie**: future development potential.
+- **Waiting on Moxie**: nothing.
