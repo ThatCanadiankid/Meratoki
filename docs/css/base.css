@@ -65,5 +65,5 @@ a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
 .foot nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 24px}
 .foot nav a{text-decoration:none;padding:8px 0;color:color-mix(in srgb,var(--ash) 85%,transparent);font-size:15.5px}.foot nav a:hover{color:var(--ash)}
 .foot small{grid-column:1/-1;display:block;padding-top:24px;border-top:1px solid color-mix(in srgb,var(--ash) 14%,transparent);color:color-mix(in srgb,var(--ash) 68%,transparent);font-size:14px}
-.foot .contact{grid-column:1/-1;margin:0;font-size:15.5px}.foot .contact a{color:var(--ash);text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--blush) 60%,transparent)}
+.foot .contact{grid-column:1/-1;margin:0;font-size:15.5px;line-height:1.8}.foot .contact a{color:var(--ash);text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--blush) 60%,transparent)}
 @media(max-width:700px){.foot .wrap{grid-template-columns:1fr}}
