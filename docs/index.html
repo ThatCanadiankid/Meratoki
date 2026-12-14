@@ -7,7 +7,7 @@
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <title>Meratoki</title>
-<meta name="claude:search" content="Website for Meratoki, a Greek-Japanese fusion restaurant concept near Syntagma Square in Athens. Seven pages: home, a photo menu with ingredients and dietary tags, the dining experience and bread service, the restaurant space, location analysis, the restaurant's philosophy and brand guide, and staff uniforms. Calm plum, cream, blush and olive palette with arched and round photo frames, in the style of an upscale restaurant website.">
+<meta name="claude:search" content="Website for Meratoki, a Greek-Japanese fusion restaurant concept near Syntagma Square in Athens. Six pages: home, a photo menu with ingredients and dietary tags, the dining experience and bread service, location analysis, the restaurant's philosophy and brand guide, and staff uniforms. Calm plum, cream, blush and olive palette with arched and round photo frames, in the style of an upscale restaurant website.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
@@ -62,7 +62,7 @@ a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
   <a class="brand" href="#home"><img class="mark" src="img/lotus.webp" width="40" height="30" alt="">Meratoki</a>
   <button class="burger" id="burger" aria-label="Open navigation" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
   <nav class="nav" id="nav" aria-label="Pages">
-    <a href="#home">Home</a><a href="#menu">Menu</a><a href="#experience">Experience</a><a href="#space">Our space</a><a href="#location">Location</a><a href="#about">About</a><a href="#team">Team</a>
+    <a href="#home">Home</a><a href="#menu">Menu</a><a href="#experience">Experience</a><a href="#location">Location</a><a href="#about">About</a><a href="#team">Team</a>
   </nav>
 </header>
 
@@ -81,10 +81,8 @@ a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
 .hero-art .arch{aspect-ratio:3/4;box-shadow:0 0 0 1px color-mix(in srgb,var(--blush) 40%,transparent),0 0 0 14px var(--plum),0 0 0 15px color-mix(in srgb,var(--blush) 35%,transparent)}
 .hero-art .arch img,.hero-art .round img{width:100%;height:100%;object-fit:cover}
 .hero-art .round{position:absolute;left:-36px;bottom:0;width:42%;aspect-ratio:1;border:8px solid var(--plum)}
-.hero-art .note{position:absolute;right:-8px;bottom:6px;max-width:210px;font-size:13px;line-height:1.4;padding:9px 12px;border-radius:10px;border:1.5px dashed var(--blush);background:var(--plum);color:var(--ash)}
-.hero-art .note b{color:var(--blush);display:block}
-@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero-art{width:min(100%,400px);margin-top:12px}.hero-art .round{left:-8px}.hero-art .note{right:0}}
-@media(max-width:600px){.hero-logo{width:104px;margin-bottom:22px}.ctas .btn{flex:1}.hero-art{width:84%;margin-left:auto;margin-right:auto}.hero-art .arch{box-shadow:0 0 0 1px color-mix(in srgb,var(--blush) 40%,transparent),0 0 0 9px var(--plum),0 0 0 10px color-mix(in srgb,var(--blush) 35%,transparent)}.hero-art .round{left:-20px;width:40%}.hero-art .note{right:-14px;max-width:180px}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero-art{width:min(100%,400px);margin-top:12px}.hero-art .round{left:-8px}}
+@media(max-width:600px){.hero-logo{width:104px;margin-bottom:22px}.ctas .btn{flex:1}.hero-art{width:84%;margin-left:auto;margin-right:auto}.hero-art .arch{box-shadow:0 0 0 1px color-mix(in srgb,var(--blush) 40%,transparent),0 0 0 9px var(--plum),0 0 0 10px color-mix(in srgb,var(--blush) 35%,transparent)}.hero-art .round{left:-20px;width:40%}}
 .intro{max-width:30ch;font:500 clamp(25px,3.4vw,40px)/1.3 var(--display);margin:0 0 24px}
 .strip-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin:clamp(48px,6vw,80px) 0 24px}
 .strip-head h2{margin:0}
@@ -100,12 +98,12 @@ a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
 .teaser{background:var(--panel)}.teaser .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,96px);align-items:center}
 .teaser .round{aspect-ratio:1;width:min(100%,420px);justify-self:center}.teaser .round img{width:100%;height:100%;object-fit:cover}
 @media(max-width:760px){.teaser .wrap{grid-template-columns:1fr}.teaser .round{width:min(78%,320px)}}
-.explore{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line)}
+.explore{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line)}
 .explore a{display:block;padding:26px 24px 26px 0;text-decoration:none;border-bottom:1px solid var(--line)}
 .explore strong{display:block;font:700 24px/1.2 var(--display);margin-bottom:6px}.explore span{font-size:15px;color:var(--soft);display:block}
 .explore a:hover strong{color:light-dark(#8c2f3c,var(--blush))}
-@media(max-width:900px){.explore{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px}}
-@media(max-width:520px){.explore{grid-template-columns:1fr}.explore a{padding:20px 0}}
+@media(max-width:900px){.explore{column-gap:24px}}
+@media(max-width:640px){.explore{grid-template-columns:1fr}.explore a{padding:20px 0}}
 </style>
 <section class="view" id="home">
   <div class="hero"><div class="wrap">
@@ -119,7 +117,6 @@ a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
     <div class="hero-art">
       <div class="arch"><img src="img/milk-bread.jpg" alt="Freshly baked Japanese milk bread"></div>
       <div class="round"><img src="img/miso-soup.jpg" alt="Japanese miso soup with tofu and wakame"></div>
-      <div class="note"><b>Still needed: exterior drawing</b>These photos stand in until the drawing of the building is ready.</div>
     </div>
   </div></div>
 
@@ -149,7 +146,6 @@ a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
 
   <div class="band"><div class="wrap">
     <div class="explore">
-      <a href="#space"><strong>Our space</strong><span>The building, signage, interior and atmosphere</span></a>
       <a href="#location"><strong>Location</strong><span>Why we chose the streets around Syntagma Square</span></a>
       <a href="#about"><strong>About</strong><span>Our name, vision, mission, values and brand</span></a>
       <a href="#team"><strong>Team</strong><span>Uniforms for the floor and the kitchen</span></a>
@@ -293,52 +289,6 @@ a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
   </div></div>
 </section>
 
-<!-- ============ OUR SPACE ============ -->
-<style>
-.space{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,3vw,40px) clamp(20px,2.5vw,32px)}
-@media(max-width:980px){.space{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.space{grid-template-columns:1fr}}
-.slot{display:flex;flex-direction:column;gap:12px}
-.frame{aspect-ratio:4/3;border:1.5px dashed var(--blush);display:grid;place-items:center;text-align:center;padding:24px;color:var(--warn);background:color-mix(in srgb,var(--blush) 8%,transparent);font-size:15px;border-radius:14px}
-.frame.arch{aspect-ratio:4/3.4}
-.slot h3{margin:6px 0 0}.slot p{margin:0;font-size:15.5px}
-.have{font-size:14.5px;color:var(--soft);border-left:2px solid var(--sage);padding-left:12px}
-.swatches{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-radius:14px;overflow:hidden}
-.swatches div{min-height:150px;padding:12px;display:flex;flex-direction:column;justify-content:flex-end;font-size:13.5px;line-height:1.35}
-.swatches b{font:700 16px/1.25 var(--display)}
-.slot .swatches div{min-height:0;aspect-ratio:auto;height:100%}.slot .swatches{aspect-ratio:4/3}
-@media(max-width:600px){.swatches,.slot .swatches{grid-template-columns:1fr;aspect-ratio:auto}.swatches div,.slot .swatches div{min-height:56px;height:auto;flex-direction:row;justify-content:space-between;align-items:center;gap:12px}}
-.intro-todo{max-width:720px;margin-bottom:clamp(32px,4vw,48px)}
-@media(max-width:600px){.frame,.frame.arch{aspect-ratio:16/9}.frame.arch{aspect-ratio:4/3}}
-</style>
-<section class="view" id="space">
-  <div class="head band"><div class="wrap"><div>
-    <h1>Our space</h1>
-    <p>The building, the signs outside and the room you sit in.</p>
-  </div></div></div>
-  <div class="band"><div class="wrap">
-    <div class="todo intro-todo"><b>Still needed: restaurant design</b>Moxie's exterior and interior designs haven't been made yet. Each frame below shows what goes where.</div>
-    <div class="space">
-      <div class="slot"><div class="frame arch">Drawing of the building</div><h3>Exterior building</h3><p>The design concept for Meratoki's building and how its look tells people what we're about.</p></div>
-      <div class="slot"><div class="frame">Drawing of the signage and branding outside</div><h3>Exterior branding</h3><p>Signage and branding on the outside of the restaurant.</p><p class="have">Already in the plan: “Our pink lotus logo and distinctive branding would also help the restaurant stand out among surrounding businesses.”</p></div>
-      <div class="slot"><div class="frame">Interior drawing or mood board</div><h3>Decor and theme</h3><p>The style and theme of the dining room: walls, floor, decorations.</p><p class="have">Already in the plan: a “calm, natural, and minimalist atmosphere.”</p></div>
-      <div class="slot"><div class="frame">Table and chair design</div><h3>Tables and materials</h3><p>What the tables and chairs look like and what they're made of.</p></div>
-      <div class="slot"><div class="frame">Lighting and atmosphere</div><h3>Lighting and atmosphere</h3><p>The lighting, sound and feel of the room.</p><p class="have">Already in the plan: “comfortable seating, soft lighting, peaceful music,” and calming low-volume music in the background.</p></div>
-      <div class="slot">
-        <div class="swatches" aria-label="Brand colour palette">
-          <div style="background:#30011E;color:#FAF6E9"><b>Plum</b>#30011E</div>
-          <div style="background:#FAF6E9;color:#30011E;box-shadow:inset 0 0 0 1px #e0d3c2"><b>Ash</b>#FAF6E9</div>
-          <div style="background:#EC9192;color:#30011E"><b>Blush</b>#EC9192</div>
-          <div style="background:#393313;color:#FAF6E9"><b>Dark Moss</b>#393313</div>
-          <div style="background:#656839;color:#FAF6E9"><b>Sage</b>#656839</div>
-        </div>
-        <h3>Colour scheme</h3>
-        <p>Meratoki's palette, from the brand guide.</p>
-        <div class="todo"><b>Still needed: interior colours</b>Where each colour goes in the room (walls, floor, fabrics, accents).</div>
-      </div>
-    </div>
-  </div></div>
-</section>
-
 <!-- ============ LOCATION ============ -->
 <style>
 .map{display:grid;place-items:center;text-align:center;min-height:clamp(280px,38vw,420px);border:1.5px dashed var(--blush);border-radius:18px;background:color-mix(in srgb,var(--blush) 8%,transparent) radial-gradient(circle at 50% 50%,color-mix(in srgb,var(--blush) 22%,transparent) 0 6px,transparent 7px);padding:28px}
@@ -434,7 +384,11 @@ a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
 .mottoband p{margin-inline:auto;color:color-mix(in srgb,var(--ash) 84%,transparent)}
 .guide{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr) minmax(0,1fr);gap:clamp(28px,4vw,56px)}
 @media(max-width:940px){.guide{grid-template-columns:1fr}}
-.fontshow{font:800 40px/1.1 var(--display);margin:0 0 6px}.fontshow2{font:400 19px/1.45 var(--body);margin:0 0 14px}
+.fontshow{font:800 40px/1.1 var(--display);margin:0 0 4px}.fontshow2{font:400 19px/1.45 var(--body);margin:0 0 4px}.fontname{font-size:14px;color:var(--soft);margin:0 0 20px}
+.swatches{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-radius:14px;overflow:hidden}
+.swatches div{min-height:150px;padding:12px;display:flex;flex-direction:column;justify-content:flex-end;font-size:13.5px;line-height:1.35}
+.swatches b{font:700 16px/1.25 var(--display)}
+@media(max-width:600px){.swatches{grid-template-columns:1fr}.swatches div{min-height:56px;height:auto;flex-direction:row;justify-content:space-between;align-items:center;gap:12px}}
 </style>
 <section class="view" id="about">
   <div class="head band"><div class="wrap"><div>
@@ -484,7 +438,6 @@ a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
       <div>
         <h3>Logo</h3>
         <img src="img/logo.webp" width="240" height="217" alt="Meratoki logo: a pink lotus above the name Meratoki in crimson capitals" style="display:block;width:min(100%,240px);height:auto;margin-bottom:16px">
-        <div class="todo"><b>Still needed: logo rules</b>Any rules for using the logo (sizes, spacing, colours it can sit on).</div>
       </div>
       <div>
         <h3>Colour palette</h3>
@@ -500,8 +453,9 @@ a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
       <div>
         <h3>Typefaces</h3>
         <p class="fontshow">Meratoki</p>
+        <p class="fontname">Shippori Mincho B1, for headings</p>
         <p class="fontshow2">A Moment of Peace, A Taste of Two Cultures.</p>
-        <div class="todo"><b>Still needed: Moxie's fonts</b>These two typefaces are placeholders until Moxie chooses the brand's fonts.</div>
+        <p class="fontname">Zen Kaku Gothic New, for body text</p>
       </div>
     </div>
   </div></div>
@@ -573,7 +527,7 @@ figcaption{font-size:14.5px;color:var(--soft);margin-top:12px;text-align:center}
 </style>
 <footer class="foot band"><div class="wrap">
   <div><p class="name-big">Meratoki</p><p class="m">A Moment of Peace, A Taste of Two Cultures.</p></div>
-  <nav aria-label="Footer"><a href="#menu">Menu</a><a href="#experience">Experience</a><a href="#space">Our space</a><a href="#location">Location</a><a href="#about">About</a><a href="#team">Team</a></nav>
+  <nav aria-label="Footer"><a href="#menu">Menu</a><a href="#experience">Experience</a><a href="#location">Location</a><a href="#about">About</a><a href="#team">Team</a></nav>
   <small>Greek-Japanese fusion near Syntagma Square, Athens. A restaurant concept for Grade 12 Restaurant and Hospitality.</small>
 </div></footer>
 
@@ -596,9 +550,12 @@ const dishes = [
   {sec:'mains', name:'Greek Burger with Feta & Tzatziki', price:15.5, role:'Signature burger', img:'burger.jpg',
    desc:'A juicy, Greek-seasoned beef patty blended with crumbled feta cheese, topped with creamy homemade tzatziki sauce, fresh lettuce, and sliced red onions, served on a toasted burger bun. A delicious combination of Mediterranean flavours.',
    ing:['Ground beef','Feta cheese','Greek yogurt','Cucumber','Fresh dill','Garlic','Oregano','Red onion','Lettuce','Hamburger bun','Black pepper and salt']},
-  {sec:'mains', name:'Japanese Chicken Curry', price:14.5, role:'Gluten-free and keto option', tags:['gf','keto'], img:'curry.jpg',
+  {sec:'mains', name:'Japanese Chicken Curry', price:14.5, role:'Gluten-free option', tags:['gf'], img:'curry.jpg',
    desc:'A comforting Japanese-style curry featuring tender pieces of chicken breast, potatoes, carrots, onions, and celery simmered in a rich, mildly sweet curry sauce. Seasoned with aromatic Japanese spices, garlic, and ginger, then served over fluffy white rice for a warm and satisfying meal.',
    ing:['Chicken breast','Potatoes','Carrots','Onions','Celery','Garlic','Fresh ginger','Japanese curry powder','Garam masala','Rice flour','Unsalted butter','Chicken stock','Gluten-free soy sauce (or tamari)','Grated sweet apple','Vegetable oil','Cayenne pepper (optional)','Salt and black pepper','White rice (for serving)']},
+  {sec:'mains', name:'Greek Stuffed Chicken', price:16.5, role:'Keto option', tags:['keto'], img:null, photoNote:'Stuffed chicken photo',
+   desc:'Tender, oven-baked chicken breasts filled with a savoury Mediterranean mixture of fresh spinach, juicy tomatoes, red onions, garlic, and crumbled feta cheese. Drizzled with olive oil and seasoned with aromatic herbs for a delicious and flavourful Greek-inspired dish.',
+   ing:['Boneless, skinless chicken breasts','Fresh spinach','Tomatoes (cherry or regular)','Feta cheese','Red onion','Fresh garlic','Olive oil','Salt','Fresh dill (optional)','Dried oregano (optional)']},
   {sec:'mains', name:'Greek Spanakorizo (Spinach Rice)', price:12, role:'Vegan option', tags:['vegan'], img:'spanakorizo.jpg',
    desc:'A traditional Greek comfort dish made with tender medium-grain rice and fresh spinach, sautéed with garlic, onions, and tomato paste. Seasoned with aromatic dill, mint, and fresh lemon juice, then finished with crumbled vegan feta for a creamy and tangy touch.',
    ing:['Medium-grain rice (such as Arborio)','Fresh baby spinach','Yellow onion','Extra-virgin olive oil','Fresh lemon juice','Garlic','Tomato paste','Dried mint','Dried dill','Vegan feta substitute','Salt and black pepper']},
@@ -606,7 +563,7 @@ const dishes = [
    desc:'Traditional Japanese rice balls made with tender, lightly salted Japanese short-grain rice, shaped into bite-sized triangles and wrapped in crisp nori seaweed. Filled with your choice of savoury tuna mayonnaise, seasoned salmon, or tangy pickled plum for a delicious and convenient Japanese snack.',
    ing:['Japanese short-grain rice (sushi rice)','Nori (dried seaweed)','Salt','Water','Tuna (optional filling)','Japanese mayonnaise (optional filling)','Salmon (optional filling)','Umeboshi (Japanese pickled plum, optional filling)','Soy sauce (optional seasoning)']},
   {sec:'desserts', name:'Japanese Purin (Custard Pudding)', price:6.5, role:'Dessert', img:'purin.jpg',
-   desc:null, descNote:'A short description of the purin.',
+   desc:'A traditional Japanese dessert featuring smooth, silky egg custard topped with a rich golden caramel sauce. Gently steamed to create a delicate, creamy texture and served chilled for a light and sweet finish.',
    ing:['Whole milk','Eggs','Granulated white sugar','Vanilla extract','Water (for caramel sauce)','Hot water (for caramel sauce)','Cherry (on top)','Cream (on top)']},
   {sec:'drinks', name:'Greek Vyssinatha (Cherry Cordial)', price:4.5, role:'Signature drink', tags:['nonalc'], img:'vyssinatha.jpg',
    desc:'A refreshing traditional Greek cherry drink made with sweet and tangy sour cherry syrup, blended with cold water and served chilled. Its vibrant red colour and naturally fruity flavour make it a refreshing Mediterranean beverage.',
@@ -631,7 +588,7 @@ for (const box of document.querySelectorAll('[data-sec]')) {
 }
 
 /* navigation state */
-const views = ['home','menu','experience','space','location','about','team'];
+const views = ['home','menu','experience','location','about','team'];
 const links = document.querySelectorAll('.nav a');
 const burger = document.getElementById('burger');
 const setNav = open => { document.body.classList.toggle('navopen', open); burger.setAttribute('aria-expanded', open); burger.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation'); };
