@@ -535,13 +535,13 @@ figcaption{font-size:14.5px;color:var(--soft);margin-top:12px;text-align:center}
 {
 const T = (t)=>`<div class="todo"><b>Still needed</b>${t}</div>`;
 const dishes = [
-  {sec:'appetizers', name:'Japanese Takoyaki', price:8.5, role:'Appetizer', img:null, photoNote:'Takoyaki photo',
+  {sec:'appetizers', name:'Japanese Takoyaki', price:8.5, role:'Appetizer', img:'takoyaki.jpg',
    desc:'Traditional Japanese street-food bites made from a savoury, dashi-seasoned batter filled with tender pieces of octopus, green onions, crispy tempura bits, and pickled ginger. Cooked until golden and lightly crispy on the outside, then drizzled with Japanese mayonnaise and sweet and savoury takoyaki sauce, finished with bonito flakes and dried seaweed.',
    ing:['All-purpose flour','Eggs','Dashi (Japanese soup stock)','Soy sauce','Cooked octopus','Green onions','Tempura bits (tenkasu)','Pickled ginger (beni shoga)','Japanese mayonnaise (Kewpie)','Takoyaki sauce','Bonito flakes','Aonori (dried seaweed flakes)']},
   {sec:'soups', name:'Japanese Miso Soup', price:5.5, role:'House soup', img:'miso-soup.jpg',
    desc:'A warm and comforting Japanese soup made with a savoury miso and dashi broth, featuring soft cubes of silken tofu and delicate wakame seaweed, garnished with freshly chopped green onions. A light and flavourful traditional Japanese starter.',
    ing:['Miso paste','Soft or silken tofu','Dried wakame seaweed','Green onions','Dashi (Japanese soup stock)','Kombu (dried kelp)','Bonito flakes (dried fish flakes)','Water']},
-  {sec:'soups', name:'Traditional Greek Salad', price:10.5, role:'Fresh salad', img:null, photoNote:'Greek salad photo',
+  {sec:'soups', name:'Traditional Greek Salad', price:10.5, role:'Fresh salad', img:'greek-salad.jpg',
    desc:'A refreshing Mediterranean salad featuring crisp cucumbers, juicy cherry tomatoes, green bell peppers, red onions, Kalamata olives, and feta cheese. Tossed in a homemade dressing of extra-virgin olive oil, red wine vinegar, garlic, and oregano, then finished with fresh mint leaves.',
    ing:['Cucumber','Cherry tomatoes','Green bell pepper','Red onion','Kalamata olives','Feta cheese','Red wine vinegar','Garlic','Dried oregano','Salt and black pepper']},
   {sec:'soups', name:'Greek Pasta Salad', price:11, role:'Pasta dish', img:'pasta-salad.jpg',
@@ -553,7 +553,7 @@ const dishes = [
   {sec:'mains', name:'Japanese Chicken Curry', price:14.5, role:'Gluten-free option', tags:['gf'], img:'curry.jpg',
    desc:'A comforting Japanese-style curry featuring tender pieces of chicken breast, potatoes, carrots, onions, and celery simmered in a rich, mildly sweet curry sauce. Seasoned with aromatic Japanese spices, garlic, and ginger, then served over fluffy white rice for a warm and satisfying meal.',
    ing:['Chicken breast','Potatoes','Carrots','Onions','Celery','Garlic','Fresh ginger','Japanese curry powder','Garam masala','Rice flour','Unsalted butter','Chicken stock','Gluten-free soy sauce (or tamari)','Grated sweet apple','Vegetable oil','Cayenne pepper (optional)','Salt and black pepper','White rice (for serving)']},
-  {sec:'mains', name:'Greek Stuffed Chicken', price:16.5, role:'Keto option', tags:['keto'], img:null, photoNote:'Stuffed chicken photo',
+  {sec:'mains', name:'Greek Stuffed Chicken', price:16.5, role:'Keto option', tags:['keto'], img:'stuffed-chicken.jpg',
    desc:'Tender, oven-baked chicken breasts filled with a savoury Mediterranean mixture of fresh spinach, juicy tomatoes, red onions, garlic, and crumbled feta cheese. Drizzled with olive oil and seasoned with aromatic herbs for a delicious and flavourful Greek-inspired dish.',
    ing:['Boneless, skinless chicken breasts','Fresh spinach','Tomatoes (cherry or regular)','Feta cheese','Red onion','Fresh garlic','Olive oil','Salt','Fresh dill (optional)','Dried oregano (optional)']},
   {sec:'mains', name:'Greek Spanakorizo (Spinach Rice)', price:12, role:'Vegan option', tags:['vegan'], img:'spanakorizo.jpg',

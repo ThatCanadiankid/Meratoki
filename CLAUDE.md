@@ -41,9 +41,8 @@ This picks up from an earlier Claude chat that built and restyled the site. A pr
 - **Layout checks** done so far: 390px phone, 800px tablet and 1280px desktop, light and dark, no sideways scroll, no script errors. Phones get a full-screen nav overlay below 940px, full-width menu photos below 600px, and a sticky section chip bar on the menu.
 
 ## Still needed from Moxie (ask Bob, one item when you reach it)
-1. **Photos**: Greek salad, takoyaki and Greek stuffed chicken.
-2. **Pasta salad ingredient list** (`ing:null`).
-3. **Future development potential** of the area (rubric asks for it; placeholder in the Location rationale).
+1. **Pasta salad ingredient list** (`ing:null`).
+2. **Future development potential** of the area (rubric asks for it; placeholder in the Location rationale).
 
 ## Settled (don't reopen)
 - **Restaurant design**: a separate presentation, not on the site. Don't add an Our space page back.
@@ -56,17 +55,19 @@ This picks up from an earlier Claude chat that built and restyled the site. A pr
 - **Kids' meal**: Onigiri.
 - **Purin description**: from Bob.
 - **Street**: Leof. Vasilissis Amalias.
+- **Photos**: every dish has one. Bob sent the takoyaki, stuffed chicken and Greek salad photos; the salad (a class photo) is cropped to the bowl. All three were resized to 900px and saved without metadata.
 
 ## Small fixes to raise with Bob (don't change silently)
 - The text names a "2025 Aerostat Handbook", but the source list cites the airport's December 2025 passenger traffic report.
 - The Greek salad description mentions olive oil and mint; its ingredient list doesn't.
 - The ages sentence ("young adults aged 20–29 and more aged 40–59") reads unclearly.
 - The feminine-style apron photo has another café's logo printed on it.
-- The miso soup and purin photos carry recipe-site watermarks; a photo credits line would be worth adding.
+- The miso soup, purin and stuffed chicken photos carry recipe-site watermarks (the chicken's says Joy Filled Eats); a photo credits line would be worth adding. Don't crop the watermarks out.
+- The stuffed chicken photo shows chicken topped with zucchini, tomatoes and feta, not chicken stuffed with spinach as the description says.
 - Moxie's location text still says the restaurant is "somewhere around Syntagma Square", though it now has a street.
 - Already handled: the leftover recipe link in the burger section and the stray "pudding/" were left off the site.
 
 ## Rubric status
-- **Done and visible**: name; logo; consistent brand elements; menu layout, section headings, ingredients (except pasta), photos (except salad, takoyaki, stuffed chicken); pricing in euros; burger, pasta, soup, salad, appetizer, dessert, drink, gluten-free, keto, vegan and kids' items; bread service photo and description; service standards, greeting, server script, protocols, special touches; location rationale and demographics with sources; map with a marker on Leof. Vasilissis Amalias; vision, mission, core values, motto; uniforms and the apron greens.
+- **Done and visible**: name; logo; consistent brand elements; menu layout, section headings, ingredients (except pasta), photos of every item; pricing in euros; burger, pasta, soup, salad, appetizer, dessert, drink, gluten-free, keto, vegan and kids' items; bread service photo and description; service standards, greeting, server script, protocols, special touches; location rationale and demographics with sources; map with a marker on Leof. Vasilissis Amalias; vision, mission, core values, motto; uniforms and the apron greens.
 - **Covered elsewhere**: restaurant design (22 points), in Moxie's separate presentation.
-- **Waiting on Moxie**: Greek salad, takoyaki and stuffed chicken photos; pasta ingredients; future development potential.
+- **Waiting on Moxie**: pasta ingredients; future development potential.
