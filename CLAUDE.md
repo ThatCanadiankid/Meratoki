@@ -45,7 +45,7 @@ This picks up from an earlier Claude chat that built and restyled the site. A pr
 - **Layout checks** done so far: 390px phone, 800px tablet and 1280px desktop, light and dark, no sideways scroll, no script errors. Phones get a full-screen nav overlay below 940px, full-width menu photos below 600px, and a sticky section chip bar on the menu.
 
 ## Still needed from Moxie (ask Bob, one item when you reach it)
-1. **Future development potential** of the area (rubric asks for it; placeholder in the Location rationale).
+1. **Future development potential** of the area (rubric asks for it; placeholder in the Location rationale). Claude drafted text with sources for Bob on 2026-12-14 (Athens airport's record 2025 traffic, Metro Line 4, the Stadiou/Panepistimiou redevelopment); add it only once Bob approves it.
 
 ## Settled (don't reopen)
 - **Restaurant design**: a separate presentation, not on the site. Don't add an Our space page back.
@@ -61,15 +61,10 @@ This picks up from an earlier Claude chat that built and restyled the site. A pr
 - **Street**: Leof. Vasilissis Amalias.
 - **Photos**: every dish has one. Bob sent the takoyaki, stuffed chicken and Greek salad photos; the salad (a class photo) is cropped to the bowl. All three were resized to 900px and saved without metadata.
 
-## Small fixes to raise with Bob (don't change silently)
-- The text names a "2025 Aerostat Handbook", but the source list cites the airport's December 2025 passenger traffic report.
-- The Greek salad description mentions olive oil and mint; its ingredient list doesn't.
-- The ages sentence ("young adults aged 20–29 and more aged 40–59") reads unclearly.
-- The feminine-style apron photo has another café's logo printed on it.
-- The miso soup, purin and stuffed chicken photos carry recipe-site watermarks (the chicken's says Joy Filled Eats); a photo credits line would be worth adding. Don't crop the watermarks out.
-- The stuffed chicken photo shows chicken topped with zucchini, tomatoes and feta, not chicken stuffed with spinach as the description says.
-- Moxie's location text still says the restaurant is "somewhere around Syntagma Square", though it now has a street.
-- Already handled: the leftover recipe link in the burger section and the stray "pudding/" were left off the site.
+## Review notes (settled, don't raise again)
+- **Fixed (Bob, 2026-12-14)**: the Greek salad ingredient list now includes the olive oil and mint its description mentions; the café logo (a coffee cup and マスタカフェ) is retouched out of `img/team/apron-feminine.jpg`, leaving a plain olive apron; the location text names Leof. Vasilissis Amalias, just south of Syntagma Square across from the National Garden, instead of "somewhere around Syntagma Square".
+- **Dismissed by Bob**: the "Aerostat Handbook" name vs the cited December 2025 traffic report; the ages sentence; recipe-site watermarks on the miso, purin and stuffed chicken photos (and a photo credits line); the stuffed chicken photo showing topped rather than stuffed chicken; the bread service having one photo; and the Pages folder setting (Pages publishes the repo root, so the site is served at https://thatcanadiankid.github.io/Meratoki/docs/ and the root URL shows the README).
+- Already handled earlier: the leftover recipe link in the burger section and the stray "pudding/" were left off the site.
 
 ## Rubric status
 - **Done and visible**: name; logo; consistent brand elements; menu layout, section headings, ingredients and photos for every item; pricing in euros; burger, pasta, soup, salad, appetizer, dessert, drink, gluten-free, keto, vegan and kids' items; bread service photo and description; service standards, greeting, server script, protocols, special touches; location rationale and demographics with sources; map with a marker on Leof. Vasilissis Amalias; vision, mission, core values, motto; uniforms and the apron greens.

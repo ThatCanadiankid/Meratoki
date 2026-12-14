@@ -13,7 +13,7 @@ const dishes = [
    ing:['Miso paste','Soft or silken tofu','Dried wakame seaweed','Green onions','Dashi (Japanese soup stock)','Kombu (dried kelp)','Bonito flakes (dried fish flakes)','Water']},
   {sec:'soups', name:'Traditional Greek Salad', price:10.5, role:'Fresh salad', tags:['veganopt'], veganOption:'Made with a vegan feta substitute instead of feta.', img:'greek-salad.jpg',
    desc:'A refreshing Mediterranean salad featuring crisp cucumbers, juicy cherry tomatoes, green bell peppers, red onions, Kalamata olives, and feta cheese. Tossed in a homemade dressing of extra-virgin olive oil, red wine vinegar, garlic, and oregano, then finished with fresh mint leaves.',
-   ing:['Cucumber','Cherry tomatoes','Green bell pepper','Red onion','Kalamata olives','Feta cheese','Red wine vinegar','Garlic','Dried oregano','Salt and black pepper']},
+   ing:['Cucumber','Cherry tomatoes','Green bell pepper','Red onion','Kalamata olives','Feta cheese','Extra-virgin olive oil','Red wine vinegar','Garlic','Dried oregano','Fresh mint leaves','Salt and black pepper']},
   {sec:'soups', name:'Greek Pasta Salad', price:11, role:'Pasta dish', tags:['veganopt'], veganOption:'Made with a vegan feta substitute instead of feta.', img:'pasta-salad.jpg',
    desc:'A refreshing Mediterranean pasta salad made with bow-tie pasta, crisp cucumbers, juicy cherry tomatoes, Kalamata olives, and red onions. Tossed in a light olive oil and red wine vinegar dressing with oregano and fresh dill, then topped with crumbled feta cheese.',
    ing:['Farfalle (bow-tie) pasta','Feta cheese','Kalamata olives','Cherry tomatoes','Cucumber','Red onion','Extra-virgin olive oil','Red wine vinegar','Dried oregano','Garlic powder','Fresh dill','Salt and black pepper']},
