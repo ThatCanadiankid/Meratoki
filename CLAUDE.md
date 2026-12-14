@@ -17,10 +17,14 @@ This picks up from an earlier Claude chat that built and restyled the site. A pr
 - Before calling anything done, go through `source/rubric.pdf` line by line and confirm each graded item is visible on the site.
 
 ## Folder layout
-- `docs/`: the published site. GitHub Pages deploys this folder (Settings → Pages → Deploy from a branch → `main` / `/docs`).
-  - `index.html`: the whole site: markup, CSS and script in one file.
-  - `img/`: photos taken from the PDFs (resized JPEGs; the chef jacket is a transparent WebP cut out with the PDF's mask), plus Moxie's logo: `logo.webp` (lotus and wordmark, brand guide) and `lotus.webp` (lotus only, nav `.mark` and home `.hero-logo`). Both were trimmed from Bob's transparent PNG, with only its faint stray background pixels removed.
-  - `favicon.png` (64px, lotus) and `apple-touch-icon.png` (180px, lotus on Ash).
+- `README.md`: the public overview of the repo (structure, how to edit, publishing). Keep it in step with this file.
+- `docs/`: the published site. GitHub Pages deploys this folder (Settings → Pages → Deploy from a branch → `main` / `/docs`); it has to stay named `docs`.
+  - `index.html`: markup only, for all six pages, with a `<!-- ==== PAGE ==== -->` comment above each. No inline `<style>` or `<script>` blocks; keep it that way.
+  - `css/base.css`: tokens, type, buttons, bands, header and nav, page heads, footer. Then one file per page: `home.css`, `menu.css`, `experience.css`, `location.css`, `about.css` (includes the brand guide swatches), `team.css`. They load in that order.
+  - `js/menu.js`: the `dishes` data and the menu renderer. `js/site.js`: nav state, phone menu, menu chips, map, home dish strip. Both are classic scripts at the end of `<body>` (not modules, so the page still works opened straight from disk), each wrapped in a `{ }` block so nothing leaks into the global scope.
+  - `img/brand/`: `logo.webp` (lotus and wordmark, brand guide), `lotus.webp` (nav `.mark`, home `.hero-logo`), `favicon.png` (64px) and `apple-touch-icon.png` (180px, lotus on Ash). The logo files were trimmed from Bob's transparent PNG, with only its faint stray background pixels removed.
+  - `img/food/`: every dish photo plus `milk-bread.jpg` (bread service). Menu dishes name just the file (`img:'curry.jpg'`); `menu.js` adds `img/food/`.
+  - `img/team/`: the aprons and the chef jacket (a transparent WebP cut out with the PDF's mask).
   - `.nojekyll`: stops GitHub from running Jekyll on the folder.
 - `source/`: Moxie's material. **Gitignored: keep it out of the public repo.**
   - `rubric.pdf`, `meratoki-business-plan.pdf`, `meratoki-menu-recipes.pdf`
@@ -28,11 +32,11 @@ This picks up from an earlier Claude chat that built and restyled the site. A pr
   - Extract pictures with `pdfimages -png <file> <prefix>` (poppler-utils).
 
 ## How the site works
-- **Six pages in one file**, switched by the URL hash with CSS only: each page is a `<section class="view" id="...">` (`home`, `menu`, `experience`, `location`, `about`, `team`). The old Our space page (`#space`) was cut at Bob's request; old `#space` links fall back to Home. `.view:is(:target,:has(:target))` shows the current one, and Home shows when no hash matches. Links inside a page (e.g. `#mains`) keep their page open via `:has(:target)`.
-- **Script** (bottom of the file): renders the menu from the `dishes` array into the `[data-sec]` boxes, sets `aria-current` on the nav, runs the phone menu (`#burger`), highlights the sticky menu section chips with an IntersectionObserver, drives the home page dish strip, and adds the map iframe.
-- **Menu data**: each dish in `dishes` has `sec`, `name`, `role`, `tags` (`gf`, `keto`, `vegan`, `nonalc`), `img`, `desc`, `ing`. A `null` value plus a `...Note` field renders a "Still needed" box. `price` is a number in euros; `priceTag(d)` renders it as `€0.00`, or "Price to come" when it's missing. Claude set the prices at Bob's request (Athens city-centre levels), so Moxie may want to adjust them.
-- **Placeholders** all share one look: dashed Blush border with a "Still needed" label (`.todo`, `.nophoto`, `.price.tbc`). Search the file for "Still needed" and "to come" to find them all.
-- **Map**: an OpenStreetMap embed injected into `#mapbox`, skipped when the hostname contains "claude" (the Claude preview blocks other sites). The pin is on Leof. Vasilissis Amalias (37.9744, 23.73535), on the avenue itself just south of Syntagma Square by the Xenofontos junction, not on any existing building. To move it, change `marker=` and the `bbox=` around it in the iframe `src`, and the "Open a larger map" link.
+- **Six pages in `index.html`**, switched by the URL hash with CSS only: each page is a `<section class="view" id="...">` (`home`, `menu`, `experience`, `location`, `about`, `team`). The old Our space page (`#space`) was cut at Bob's request; old `#space` links fall back to Home. `.view:is(:target,:has(:target))` shows the current one, and Home shows when no hash matches. Links inside a page (e.g. `#mains`) keep their page open via `:has(:target)`.
+- **Scripts**: `menu.js` renders the menu from the `dishes` array into the `[data-sec]` boxes; `site.js` sets `aria-current` on the nav, runs the phone menu (`#burger`), highlights the sticky menu section chips with an IntersectionObserver, drives the home page dish strip, and adds the map iframe.
+- **Menu data** (`js/menu.js`): each dish in `dishes` has `sec`, `name`, `role`, `tags` (`gf`, `keto`, `vegan`, `nonalc`), `img`, `desc`, `ing`. A `null` value plus a `...Note` field renders a "Still needed" box. `price` is a number in euros; `priceTag(d)` renders it as `€0.00`, or "Price to come" when it's missing. Claude set the prices at Bob's request (Athens city-centre levels), so Moxie may want to adjust them.
+- **Placeholders** all share one look: dashed Blush border with a "Still needed" label (`.todo`, `.nophoto`, `.price.tbc`). Search `index.html` and `js/menu.js` for "Still needed" and "to come" to find them all.
+- **Map** (`js/site.js`): an OpenStreetMap embed injected into `#mapbox`, skipped when the hostname contains "claude" (the Claude preview blocks other sites). The pin is on Leof. Vasilissis Amalias (37.9744, 23.73535), on the avenue itself just south of Syntagma Square by the Xenofontos junction, not on any existing building. To move it, change `marker=` and the `bbox=` around it in the iframe `src`, and the "Open a larger map" link in `index.html`.
 
 ## Design
 - **Colours** (Moxie's palette): Plum `#30011E`, Ash `#FAF6E9`, Blush `#EC9192`, Dark Moss `#393313`, Sage `#656839`. CSS tokens in `:root`, with `light-dark()` for dark mode (the dark theme is a deeper plum).
@@ -41,8 +45,7 @@ This picks up from an earlier Claude chat that built and restyled the site. A pr
 - **Layout checks** done so far: 390px phone, 800px tablet and 1280px desktop, light and dark, no sideways scroll, no script errors. Phones get a full-screen nav overlay below 940px, full-width menu photos below 600px, and a sticky section chip bar on the menu.
 
 ## Still needed from Moxie (ask Bob, one item when you reach it)
-1. **Pasta salad ingredient list** (`ing:null`).
-2. **Future development potential** of the area (rubric asks for it; placeholder in the Location rationale).
+1. **Future development potential** of the area (rubric asks for it; placeholder in the Location rationale).
 
 ## Settled (don't reopen)
 - **Restaurant design**: a separate presentation, not on the site. Don't add an Our space page back.
@@ -53,7 +56,7 @@ This picks up from an earlier Claude chat that built and restyled the site. A pr
 - **Keto option**: Greek Stuffed Chicken (text from Bob), in Mains. The Japanese Chicken Curry is the gluten-free option only.
 - **Vegan option**: Spanakorizo, with Bob's recipe change from feta to a vegan feta substitute.
 - **Kids' meal**: Onigiri.
-- **Purin description**: from Bob.
+- **Purin description** and **pasta salad ingredients**: from Bob.
 - **Street**: Leof. Vasilissis Amalias.
 - **Photos**: every dish has one. Bob sent the takoyaki, stuffed chicken and Greek salad photos; the salad (a class photo) is cropped to the bowl. All three were resized to 900px and saved without metadata.
 
@@ -68,6 +71,6 @@ This picks up from an earlier Claude chat that built and restyled the site. A pr
 - Already handled: the leftover recipe link in the burger section and the stray "pudding/" were left off the site.
 
 ## Rubric status
-- **Done and visible**: name; logo; consistent brand elements; menu layout, section headings, ingredients (except pasta), photos of every item; pricing in euros; burger, pasta, soup, salad, appetizer, dessert, drink, gluten-free, keto, vegan and kids' items; bread service photo and description; service standards, greeting, server script, protocols, special touches; location rationale and demographics with sources; map with a marker on Leof. Vasilissis Amalias; vision, mission, core values, motto; uniforms and the apron greens.
+- **Done and visible**: name; logo; consistent brand elements; menu layout, section headings, ingredients and photos for every item; pricing in euros; burger, pasta, soup, salad, appetizer, dessert, drink, gluten-free, keto, vegan and kids' items; bread service photo and description; service standards, greeting, server script, protocols, special touches; location rationale and demographics with sources; map with a marker on Leof. Vasilissis Amalias; vision, mission, core values, motto; uniforms and the apron greens.
 - **Covered elsewhere**: restaurant design (22 points), in Moxie's separate presentation.
-- **Waiting on Moxie**: pasta ingredients; future development potential.
+- **Waiting on Moxie**: future development potential.

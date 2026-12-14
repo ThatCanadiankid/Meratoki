@@ -1,0 +1,26 @@
+/* About page: name, vision, mission, values, motto and brand guide */
+.eq{display:flex;align-items:center;gap:clamp(10px,1.6vw,22px);flex-wrap:wrap}
+.eq span{font:700 clamp(22px,2.6vw,32px)/1 var(--display);color:var(--ash)}.eq i{font:500 clamp(20px,2.2vw,28px)/1 var(--display);color:var(--blush);font-style:normal}
+.eq .whole{background:var(--blush);color:var(--plum);padding:12px 18px;border-radius:999px}
+.lead{font:500 clamp(21px,2.6vw,29px)/1.5 var(--display);max-width:42ch}
+.name{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin:8px 0 32px}
+.name div{border-top:1px solid var(--line);padding-top:18px}
+.name strong{display:block;font:800 clamp(40px,6vw,72px)/1 var(--display);margin-bottom:10px}
+.name small{display:block;font-size:14px;color:light-dark(#9a4552,var(--blush));margin-bottom:6px;font-weight:500}
+.name span{font-size:16px;color:var(--soft)}
+@media(max-width:560px){.name{grid-template-columns:1fr}}
+.values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,48px);margin:8px 0 24px}
+.values div{position:relative;padding-top:64px}
+.values div::before{content:attr(data-n);position:absolute;top:0;left:0;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font:700 20px/1 var(--display);background:var(--plum);color:var(--blush)}
+.values p{font-size:15.5px}
+@media(max-width:860px){.values{grid-template-columns:1fr}.values div{padding:0 0 0 66px}}
+.mottoband{background:var(--plum) var(--wave);color:var(--ash);text-align:center}
+.mottoband .big{font:800 clamp(32px,5.4vw,64px)/1.15 var(--display);margin:0 auto 26px;max-width:none}
+.mottoband p{margin-inline:auto;color:color-mix(in srgb,var(--ash) 84%,transparent)}
+.guide{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr) minmax(0,1fr);gap:clamp(28px,4vw,56px)}
+@media(max-width:940px){.guide{grid-template-columns:1fr}}
+.fontshow{font:800 40px/1.1 var(--display);margin:0 0 4px}.fontshow2{font:400 19px/1.45 var(--body);margin:0 0 4px}.fontname{font-size:14px;color:var(--soft);margin:0 0 20px}
+.swatches{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-radius:14px;overflow:hidden}
+.swatches div{min-height:150px;padding:12px;display:flex;flex-direction:column;justify-content:flex-end;font-size:13.5px;line-height:1.35}
+.swatches b{font:700 16px/1.25 var(--display)}
+@media(max-width:600px){.swatches{grid-template-columns:1fr}.swatches div{min-height:56px;height:auto;flex-direction:row;justify-content:space-between;align-items:center;gap:12px}}

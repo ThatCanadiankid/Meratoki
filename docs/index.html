@@ -4,62 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#30011E">
-<link rel="icon" type="image/png" href="favicon.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="img/brand/favicon.png">
+<link rel="apple-touch-icon" href="img/brand/apple-touch-icon.png">
 <title>Meratoki</title>
 <meta name="claude:search" content="Website for Meratoki, a Greek-Japanese fusion restaurant concept near Syntagma Square in Athens. Six pages: home, a photo menu with ingredients and dietary tags, the dining experience and bread service, location analysis, the restaurant's philosophy and brand guide, and staff uniforms. Calm plum, cream, blush and olive palette with arched and round photo frames, in the style of an upscale restaurant website.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
-<style>
-/* Brand: Plum #30011E, Ash #FAF6E9, Blush #EC9192, Dark Moss #393313, Sage #656839. Fonts are placeholders until Moxie picks hers. Signature device: arch (Greek) and circle (Japanese) frames. */
-:root{color-scheme:light dark;--plum:#30011E;--ash:#FAF6E9;--blush:#EC9192;--moss:#393313;--sage:#656839;--bg:light-dark(#FAF6E9,#1a0110);--ink:light-dark(#30011E,#FAF6E9);--soft:light-dark(#62404f,#d9c7d0);--panel:light-dark(#f3ecdd,#250919);--line:light-dark(#e0d3c2,#47213a);--warn:light-dark(#9c3b45,#f4b8b9);--display:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",Georgia,serif;--body:"Zen Kaku Gothic New","Hiragino Sans","Segoe UI",system-ui,sans-serif;--wave:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='24' viewBox='0 0 48 24'%3E%3Cg fill='none' stroke='%23FAF6E9' stroke-opacity='.07' stroke-width='1.2'%3E%3Cpath d='M0 24a24 24 0 0 1 48 0M8 24a16 16 0 0 1 32 0M16 24a8 8 0 0 1 16 0M-24 12a24 24 0 0 1 48 0M24 12a24 24 0 0 1 48 0M-16 12a16 16 0 0 1 32 0M32 12a16 16 0 0 1 32 0'/%3E%3C/g%3E%3C/svg%3E")}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:80px;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.75 var(--body);overflow-x:clip;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.1;margin:0 0 .5em;text-wrap:balance}
-h2{font-size:clamp(30px,4.4vw,48px)}h3{font-size:clamp(20px,2vw,23px);line-height:1.25}
-p{margin:0 0 1em;max-width:66ch;text-wrap:pretty}img{max-width:100%;display:block}
-a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
-:focus-visible{outline:3px solid var(--blush);outline-offset:3px}
-.band{padding-block:clamp(48px,7vw,104px);padding-inline:max(5vw,20px)}.wrap{max-width:1240px;margin-inline:auto}
-.view{display:none}.view:is(:target,:has(:target)),body:not(:has(:target)) #home{display:block;animation:rise .6s ease-out}
-@keyframes rise{from{opacity:0;transform:translateY(10px)}}
-.arch{border-radius:999px 999px 6px 6px;overflow:hidden}.round{border-radius:50%;overflow:hidden}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;font:500 15.5px/1 var(--body);text-decoration:none;border:1.5px solid currentColor}.btn.fill{background:var(--blush);color:var(--plum);border-color:var(--blush)}
-.more{font-weight:700;font-size:15.5px;text-decoration:none;border-bottom:1.5px solid var(--blush);padding-bottom:3px}
-.todo{border:1.5px dashed var(--blush);background:color-mix(in srgb,var(--blush) 12%,transparent);border-radius:10px;padding:14px 16px;font-size:15px;line-height:1.55}
-.todo b:first-child{display:block;font-size:13.5px;color:var(--warn);margin-bottom:2px}
-@media(max-width:600px){body{font-size:16px}.band{padding-inline:20px}}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-</style>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/menu.css">
+<link rel="stylesheet" href="css/experience.css">
+<link rel="stylesheet" href="css/location.css">
+<link rel="stylesheet" href="css/about.css">
+<link rel="stylesheet" href="css/team.css">
 </head>
 <body>
 
-<style>
-.top{position:sticky;top:0;z-index:20;height:68px;background:var(--plum);color:var(--ash);display:flex;align-items:center;gap:20px;padding:0 max(5vw,20px);border-bottom:1px solid color-mix(in srgb,var(--blush) 25%,transparent)}
-.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font:800 24px/1 var(--display);letter-spacing:.03em}
-.mark{display:block;width:40px;height:30px;flex:none}
-.nav{display:flex;gap:2px;margin-inline-start:auto}
-.nav a{text-decoration:none;padding:12px 13px;font-size:15px;color:color-mix(in srgb,var(--ash) 78%,transparent);position:relative}
-.nav a:hover{color:var(--ash)}.nav a[aria-current=page]{color:var(--ash)}
-.nav a[aria-current=page]::after{content:"";position:absolute;left:50%;bottom:4px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--blush)}
-.burger{display:none;margin-inline-start:auto;width:48px;height:48px;border:0;background:none;color:var(--ash);cursor:pointer;padding:12px;margin-right:-12px}
-.burger span{display:block;height:1.5px;background:currentColor;margin:6px 0;transition:transform .3s,opacity .3s}
-.navopen .burger span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}.navopen .burger span:nth-child(2){opacity:0}.navopen .burger span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
-@media(max-width:940px){
-  .burger{display:block}
-  .nav{position:fixed;inset:68px 0 0;margin:0;flex-direction:column;gap:0;background:var(--plum) var(--wave);padding:16px 20px 40px;overflow-y:auto;visibility:hidden;opacity:0;transform:translateY(-8px);transition:opacity .25s,transform .25s,visibility .25s}
-  .navopen .nav{visibility:visible;opacity:1;transform:none}
-  .nav a{font:700 30px/1.2 var(--display);color:var(--ash);padding:14px 4px;border-bottom:1px solid color-mix(in srgb,var(--ash) 12%,transparent)}
-  .nav a[aria-current=page]{color:var(--blush)}.nav a[aria-current=page]::after{display:none}
-  .navopen{overflow:hidden}
-}
-@media(max-width:600px){.top{height:60px;padding:0 20px}.nav{inset:60px 0 0}.brand{font-size:22px}}
-</style>
 <header class="top">
-  <a class="brand" href="#home"><img class="mark" src="img/lotus.webp" width="40" height="30" alt="">Meratoki</a>
+  <a class="brand" href="#home"><img class="mark" src="img/brand/lotus.webp" width="40" height="30" alt="">Meratoki</a>
   <button class="burger" id="burger" aria-label="Open navigation" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
   <nav class="nav" id="nav" aria-label="Pages">
     <a href="#home">Home</a><a href="#menu">Menu</a><a href="#experience">Experience</a><a href="#location">Location</a><a href="#about">About</a><a href="#team">Team</a>
@@ -69,54 +32,18 @@ a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
 <main>
 
 <!-- ============ HOME ============ -->
-<style>
-.hero{background:var(--plum) var(--wave);color:var(--ash);padding:clamp(40px,6vw,88px) max(5vw,20px) clamp(56px,7vw,104px);overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,80px);align-items:center}
-.hero-logo{display:block;width:132px;height:auto;margin-bottom:28px}
-.hero h1{font:800 clamp(60px,10.5vw,138px)/.95 var(--display);margin:0 0 22px;letter-spacing:.005em}
-.motto{font:500 clamp(21px,2.5vw,30px)/1.35 var(--display);color:var(--blush);margin:0 0 18px}
-.hero-sub{color:color-mix(in srgb,var(--ash) 82%,transparent);margin:0 0 32px;font-size:17px}
-.ctas{display:flex;flex-wrap:wrap;gap:12px}
-.hero-art{position:relative;justify-self:center;width:min(100%,440px);padding-bottom:40px}
-.hero-art .arch{aspect-ratio:3/4;box-shadow:0 0 0 1px color-mix(in srgb,var(--blush) 40%,transparent),0 0 0 14px var(--plum),0 0 0 15px color-mix(in srgb,var(--blush) 35%,transparent)}
-.hero-art .arch img,.hero-art .round img{width:100%;height:100%;object-fit:cover}
-.hero-art .round{position:absolute;left:-36px;bottom:0;width:42%;aspect-ratio:1;border:8px solid var(--plum)}
-@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero-art{width:min(100%,400px);margin-top:12px}.hero-art .round{left:-8px}}
-@media(max-width:600px){.hero-logo{width:104px;margin-bottom:22px}.ctas .btn{flex:1}.hero-art{width:84%;margin-left:auto;margin-right:auto}.hero-art .arch{box-shadow:0 0 0 1px color-mix(in srgb,var(--blush) 40%,transparent),0 0 0 9px var(--plum),0 0 0 10px color-mix(in srgb,var(--blush) 35%,transparent)}.hero-art .round{left:-20px;width:40%}}
-.intro{max-width:30ch;font:500 clamp(25px,3.4vw,40px)/1.3 var(--display);margin:0 0 24px}
-.strip-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin:clamp(48px,6vw,80px) 0 24px}
-.strip-head h2{margin:0}
-.strip{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:clamp(16px,2vw,28px);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:6px}
-.strip::-webkit-scrollbar{display:none}
-.strip a{scroll-snap-align:start;text-decoration:none;display:block}
-.strip .arch{aspect-ratio:3/4;margin-bottom:14px}.strip img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
-.strip a:hover img{transform:scale(1.04)}
-.strip strong{display:block;font:700 18px/1.3 var(--display)}.strip span{font-size:14px;color:var(--soft)}
-.arrows{display:none;gap:8px}.arrows button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--line);background:none;color:var(--ink);font-size:20px;cursor:pointer}
-@media(max-width:900px){.strip{grid-auto-columns:62%}.arrows{display:flex}}
-@media(max-width:520px){.strip{grid-auto-columns:74%}}
-.teaser{background:var(--panel)}.teaser .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,96px);align-items:center}
-.teaser .round{aspect-ratio:1;width:min(100%,420px);justify-self:center}.teaser .round img{width:100%;height:100%;object-fit:cover}
-@media(max-width:760px){.teaser .wrap{grid-template-columns:1fr}.teaser .round{width:min(78%,320px)}}
-.explore{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line)}
-.explore a{display:block;padding:26px 24px 26px 0;text-decoration:none;border-bottom:1px solid var(--line)}
-.explore strong{display:block;font:700 24px/1.2 var(--display);margin-bottom:6px}.explore span{font-size:15px;color:var(--soft);display:block}
-.explore a:hover strong{color:light-dark(#8c2f3c,var(--blush))}
-@media(max-width:900px){.explore{column-gap:24px}}
-@media(max-width:640px){.explore{grid-template-columns:1fr}.explore a{padding:20px 0}}
-</style>
 <section class="view" id="home">
   <div class="hero"><div class="wrap">
     <div>
-      <img class="hero-logo" src="img/lotus.webp" width="132" height="100" alt="Meratoki's pink lotus logo">
+      <img class="hero-logo" src="img/brand/lotus.webp" width="132" height="100" alt="Meratoki's pink lotus logo">
       <h1>Meratoki</h1>
       <p class="motto">A Moment of Peace,<br>A Taste of Two Cultures.</p>
       <p class="hero-sub">Greek-Japanese fusion near Syntagma Square, in the heart of Athens.</p>
       <div class="ctas"><a class="btn fill" href="#menu">See the menu</a><a class="btn" href="#location">Find us</a></div>
     </div>
     <div class="hero-art">
-      <div class="arch"><img src="img/milk-bread.jpg" alt="Freshly baked Japanese milk bread"></div>
-      <div class="round"><img src="img/miso-soup.jpg" alt="Japanese miso soup with tofu and wakame"></div>
+      <div class="arch"><img src="img/food/milk-bread.jpg" alt="Freshly baked Japanese milk bread"></div>
+      <div class="round"><img src="img/food/miso-soup.jpg" alt="Japanese miso soup with tofu and wakame"></div>
     </div>
   </div></div>
 
@@ -125,17 +52,17 @@ a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
     <a class="more" href="#about">Read our story</a>
     <div class="strip-head"><h2>From the menu</h2><div class="arrows"><button type="button" data-dir="-1" aria-label="Previous dishes">‹</button><button type="button" data-dir="1" aria-label="Next dishes">›</button></div></div>
     <div class="strip" id="strip" tabindex="0" aria-label="Dishes from the menu">
-      <a href="#mains"><div class="arch"><img src="img/burger.jpg" alt="Greek burger with feta and tzatziki" loading="lazy"></div><strong>Greek Burger with Feta &amp; Tzatziki</strong><span>Signature burger</span></a>
-      <a href="#soups-salads"><div class="arch"><img src="img/miso-soup.jpg" alt="Japanese miso soup" loading="lazy"></div><strong>Japanese Miso Soup</strong><span>House soup</span></a>
-      <a href="#mains"><div class="arch"><img src="img/curry.jpg" alt="Japanese chicken curry with rice" loading="lazy"></div><strong>Japanese Chicken Curry</strong><span>Gluten-free</span></a>
-      <a href="#desserts"><div class="arch"><img src="img/purin.jpg" alt="Japanese purin custard pudding with a cherry on top" loading="lazy"></div><strong>Japanese Purin</strong><span>Dessert</span></a>
-      <a href="#drinks"><div class="arch"><img src="img/vyssinatha.jpg" alt="Glass of Greek vyssinatha cherry cordial" loading="lazy"></div><strong>Greek Vyssinatha</strong><span>Signature drink</span></a>
+      <a href="#mains"><div class="arch"><img src="img/food/burger.jpg" alt="Greek burger with feta and tzatziki" loading="lazy"></div><strong>Greek Burger with Feta &amp; Tzatziki</strong><span>Signature burger</span></a>
+      <a href="#soups-salads"><div class="arch"><img src="img/food/miso-soup.jpg" alt="Japanese miso soup" loading="lazy"></div><strong>Japanese Miso Soup</strong><span>House soup</span></a>
+      <a href="#mains"><div class="arch"><img src="img/food/curry.jpg" alt="Japanese chicken curry with rice" loading="lazy"></div><strong>Japanese Chicken Curry</strong><span>Gluten-free</span></a>
+      <a href="#desserts"><div class="arch"><img src="img/food/purin.jpg" alt="Japanese purin custard pudding with a cherry on top" loading="lazy"></div><strong>Japanese Purin</strong><span>Dessert</span></a>
+      <a href="#drinks"><div class="arch"><img src="img/food/vyssinatha.jpg" alt="Glass of Greek vyssinatha cherry cordial" loading="lazy"></div><strong>Greek Vyssinatha</strong><span>Signature drink</span></a>
     </div>
     <p style="margin:28px 0 0"><a class="more" href="#menu">See the full menu</a></p>
   </div></div>
 
   <div class="band teaser"><div class="wrap">
-    <div class="round"><img src="img/milk-bread.jpg" alt="Japanese milk bread" loading="lazy"></div>
+    <div class="round"><img src="img/food/milk-bread.jpg" alt="Japanese milk bread" loading="lazy"></div>
     <div>
       <h2>Bread service</h2>
       <p>Instead of serving regular plain bread, we will offer a basket of freshly baked Japanese milk bread which has a soft, fluffy texture and a slightly sweet flavour.</p>
@@ -153,52 +80,7 @@ a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
   </div></div>
 </section>
 
-<!-- shared page parts -->
-<style>
-.head{background:var(--plum) var(--wave);color:var(--ash);padding-block:clamp(48px,7vw,96px)}
-.head .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:center}
-.head h1{font:800 clamp(44px,7vw,84px)/1 var(--display);margin:0 0 16px}
-.head p{color:color-mix(in srgb,var(--ash) 82%,transparent);margin:0;font-size:clamp(16.5px,1.6vw,19px);max-width:44ch}
-@media(max-width:760px){.head .wrap{grid-template-columns:1fr}}
-.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,5vw,72px);align-items:start}
-@media(max-width:800px){.cols{grid-template-columns:1fr}}
-.panel{background:var(--panel)}
-.trio{display:flex}.trio .round{width:clamp(92px,11vw,150px);aspect-ratio:1;border:5px solid var(--plum);margin-left:-26px}.trio .round:first-child{margin-left:0}.trio img{width:100%;height:100%;object-fit:cover}
-</style>
-
 <!-- ============ MENU ============ -->
-<style>
-.tagkey{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:24px;font-size:15px;color:color-mix(in srgb,var(--ash) 85%,transparent)}
-.tag{display:inline-flex;align-items:center;font-size:12.5px;font-weight:700;line-height:1;padding:6px 10px;border-radius:999px;background:var(--sage);color:var(--ash);margin-right:4px}
-.tag.keto{background:var(--moss);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ash) 25%,transparent)}.tag.vegan{background:#4d6a2e}.tag.nonalc{background:transparent;color:inherit;box-shadow:inset 0 0 0 1px currentColor;font-weight:500}
-.chips{position:sticky;top:68px;z-index:10;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:12px max(5vw,20px);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.chips::-webkit-scrollbar{display:none}
-.chips a{flex:none;text-decoration:none;min-height:42px;display:inline-flex;align-items:center;padding:0 18px;border:1px solid var(--line);border-radius:999px;font-size:15px;transition:background .2s,color .2s}
-.chips a.on{background:var(--plum);color:var(--ash);border-color:var(--plum)}
-:root[data-theme=dark] .chips a.on{background:var(--blush);color:var(--plum);border-color:var(--blush)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .chips a.on{background:var(--blush);color:var(--plum);border-color:var(--blush)}}
-@media(max-width:600px){.chips{top:60px;padding-inline:20px}}
-.msec{padding-top:clamp(40px,5vw,72px);scroll-margin-top:136px}
-.sechead{display:flex;align-items:center;gap:18px;margin-bottom:8px}.sechead h2{margin:0;flex:none}
-.sechead::after{content:"";flex:1;height:1px;background:var(--line)}
-.items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(28px,4vw,64px)}
-@media(max-width:980px){.items{grid-template-columns:1fr}}
-.item{display:grid;grid-template-columns:176px minmax(0,1fr);gap:24px;padding:28px 0;border-bottom:1px solid var(--line)}
-.item .ph{width:176px;aspect-ratio:1;border-radius:14px;overflow:hidden}.item .ph img{width:100%;height:100%;object-fit:cover}
-.nophoto{border:1.5px dashed var(--blush);display:grid;place-items:center;text-align:center;font-size:13.5px;line-height:1.35;padding:12px;color:var(--warn);background:color-mix(in srgb,var(--blush) 10%,transparent)}
-.ihead{display:flex;gap:10px;align-items:baseline}
-.ihead h3{margin:0;flex:0 1 auto}.ihead i{flex:1 1 24px;border-bottom:2px dotted var(--line);transform:translateY(-5px)}
-.price{flex:none;font:700 18px/1.3 var(--display)}.price.tbc{font:500 13px/1.3 var(--body);color:var(--warn);border:1.5px dashed var(--blush);border-radius:999px;padding:4px 10px;white-space:nowrap}
-.role{font-size:14px;font-weight:500;color:light-dark(#9a4552,var(--blush));margin:4px 0 10px}.tags{margin-bottom:12px}
-.item p{font-size:15.5px;margin:0 0 12px;line-height:1.7}
-.ing{font-size:14.5px;color:var(--soft);margin:0}.ing b{color:var(--ink);font-weight:700}
-.item .todo{margin-top:12px;font-size:14px}
-@media(max-width:600px){
-  .item{grid-template-columns:1fr;gap:16px;padding:24px 0 28px}
-  .item .ph{width:100%;aspect-ratio:3/2}
-  .ihead{flex-wrap:wrap;row-gap:6px}.ihead h3{flex-basis:100%}.ihead i{display:none}
-}
-</style>
 <section class="view" id="menu">
   <div class="head band"><div class="wrap">
     <div>
@@ -206,7 +88,7 @@ a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
       <p>Greek and Japanese dishes, side by side. All prices are in euros (€).</p>
       <div class="tagkey"><span><span class="tag">GF</span>Gluten-free</span><span><span class="tag keto">Keto</span>Keto</span><span><span class="tag vegan">Vegan</span>Vegan</span></div>
     </div>
-    <div class="trio" aria-hidden="true"><div class="round"><img src="img/burger.jpg" alt=""></div><div class="round"><img src="img/miso-soup.jpg" alt=""></div><div class="round"><img src="img/purin.jpg" alt=""></div></div>
+    <div class="trio" aria-hidden="true"><div class="round"><img src="img/food/burger.jpg" alt=""></div><div class="round"><img src="img/food/miso-soup.jpg" alt=""></div><div class="round"><img src="img/food/purin.jpg" alt=""></div></div>
   </div></div>
   <nav class="chips" id="chips" aria-label="Menu sections">
     <a href="#appetizers">Appetizers</a><a href="#soups-salads">Soups and salads</a><a href="#mains">Mains</a><a href="#kids">Kids</a><a href="#desserts">Desserts</a><a href="#drinks">Drinks</a>
@@ -222,32 +104,13 @@ a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
 </section>
 
 <!-- ============ EXPERIENCE ============ -->
-<style>
-.bread{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,6vw,96px);align-items:center}
-.bread .arch{aspect-ratio:4/5;width:min(100%,460px);justify-self:center}.bread .arch img{width:100%;height:100%;object-fit:cover}
-@media(max-width:800px){.bread{grid-template-columns:1fr}.bread .arch{width:min(84%,360px)}}
-.greet{background:var(--plum) var(--wave);color:var(--ash);text-align:center}
-.greet .who{font-size:15px;color:var(--blush);margin:0 auto 18px}
-.greet blockquote{font:700 clamp(30px,5vw,60px)/1.15 var(--display);margin:0 auto 24px;max-width:20ch;text-wrap:balance}
-.greet p{margin-inline:auto;color:color-mix(in srgb,var(--ash) 84%,transparent)}
-.script{position:relative;background:var(--panel);border-radius:18px;padding:clamp(24px,4vw,44px);padding-left:clamp(32px,5vw,60px);font:500 clamp(18px,2vw,21px)/1.6 var(--display);max-width:820px}
-.script::before{content:"";position:absolute;left:clamp(14px,2.4vw,28px);top:28px;bottom:28px;width:2px;background:var(--blush);border-radius:2px}
-.rules{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
-.rules li{padding:16px 0 16px 30px;border-bottom:1px solid var(--line);position:relative}
-.rules li::before{content:"";position:absolute;left:3px;top:26px;width:10px;height:10px;border-radius:50%;border:1.5px solid var(--blush)}
-@media(max-width:760px){.rules{grid-template-columns:1fr}}
-.touches{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(24px,3vw,40px)}
-@media(max-width:980px){.touches{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.touches{grid-template-columns:1fr}}
-.touches svg{width:52px;height:52px;padding:10px;border-radius:50%;background:var(--plum);stroke:var(--blush);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px}
-.touches h3{font-size:20px;margin-bottom:6px}.touches p{font-size:15.5px;margin:0}
-</style>
 <section class="view" id="experience">
   <div class="head band"><div class="wrap"><div>
     <h1>The Meratoki experience</h1>
     <p>Calm, attentive service from the first greeting to the last cup of tea.</p>
   </div></div></div>
   <div class="band"><div class="wrap bread">
-    <div class="arch"><img src="img/milk-bread.jpg" alt="A loaf of freshly baked Japanese milk bread" loading="lazy"></div>
+    <div class="arch"><img src="img/food/milk-bread.jpg" alt="A loaf of freshly baked Japanese milk bread" loading="lazy"></div>
     <div>
       <h2>Bread service</h2>
       <p>Our bread service will be a complimentary offering provided to every table before customers receive their main meals. Instead of serving regular plain bread, we will offer a basket of freshly baked Japanese milk bread which has a soft, fluffy texture and a slightly sweet flavour.</p>
@@ -290,19 +153,6 @@ a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
 </section>
 
 <!-- ============ LOCATION ============ -->
-<style>
-.map{display:grid;place-items:center;text-align:center;min-height:clamp(280px,38vw,420px);border:1.5px dashed var(--blush);border-radius:18px;background:color-mix(in srgb,var(--blush) 8%,transparent) radial-gradient(circle at 50% 50%,color-mix(in srgb,var(--blush) 22%,transparent) 0 6px,transparent 7px);padding:28px}
-.map div{max-width:50ch}.map b{display:block;font:700 24px/1.25 var(--display);margin:42px 0 8px}
-.map.live{padding:0;border:0;background:var(--panel);overflow:hidden;box-shadow:0 0 0 1px var(--line)}.map iframe{display:block;width:100%;height:clamp(320px,42vw,480px);border:0}
-.mapfoot{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between;margin-top:20px}.mapfoot .addr{margin:0;font-size:16px}.mapfoot .addr b{display:block;font:700 22px/1.3 var(--display);margin-bottom:2px}
-.figs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:2px solid var(--ink);margin:8px 0 clamp(40px,5vw,64px)}
-.figs div{padding:20px 20px 20px 0;border-bottom:1px solid var(--line)}
-.figs strong{display:block;font:800 clamp(30px,3.6vw,46px)/1.05 var(--display);margin-bottom:8px}
-.figs span{font-size:14px;color:var(--soft);display:block;line-height:1.5}
-@media(max-width:980px){.figs{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:600px){.figs{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px}.figs div{padding-right:0}.figs div:last-child{grid-column:1/-1}}
-.src{font-size:14.5px;padding-left:20px;margin:0}.src li{margin-bottom:12px;overflow-wrap:anywhere}
-</style>
 <section class="view" id="location">
   <div class="head band"><div class="wrap"><div>
     <h1>Location</h1>
@@ -363,33 +213,6 @@ a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
 </section>
 
 <!-- ============ ABOUT ============ -->
-<style>
-.eq{display:flex;align-items:center;gap:clamp(10px,1.6vw,22px);flex-wrap:wrap}
-.eq span{font:700 clamp(22px,2.6vw,32px)/1 var(--display);color:var(--ash)}.eq i{font:500 clamp(20px,2.2vw,28px)/1 var(--display);color:var(--blush);font-style:normal}
-.eq .whole{background:var(--blush);color:var(--plum);padding:12px 18px;border-radius:999px}
-.lead{font:500 clamp(21px,2.6vw,29px)/1.5 var(--display);max-width:42ch}
-.name{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin:8px 0 32px}
-.name div{border-top:1px solid var(--line);padding-top:18px}
-.name strong{display:block;font:800 clamp(40px,6vw,72px)/1 var(--display);margin-bottom:10px}
-.name small{display:block;font-size:14px;color:light-dark(#9a4552,var(--blush));margin-bottom:6px;font-weight:500}
-.name span{font-size:16px;color:var(--soft)}
-@media(max-width:560px){.name{grid-template-columns:1fr}}
-.values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,48px);margin:8px 0 24px}
-.values div{position:relative;padding-top:64px}
-.values div::before{content:attr(data-n);position:absolute;top:0;left:0;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font:700 20px/1 var(--display);background:var(--plum);color:var(--blush)}
-.values p{font-size:15.5px}
-@media(max-width:860px){.values{grid-template-columns:1fr}.values div{padding:0 0 0 66px}}
-.mottoband{background:var(--plum) var(--wave);color:var(--ash);text-align:center}
-.mottoband .big{font:800 clamp(32px,5.4vw,64px)/1.15 var(--display);margin:0 auto 26px;max-width:none}
-.mottoband p{margin-inline:auto;color:color-mix(in srgb,var(--ash) 84%,transparent)}
-.guide{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr) minmax(0,1fr);gap:clamp(28px,4vw,56px)}
-@media(max-width:940px){.guide{grid-template-columns:1fr}}
-.fontshow{font:800 40px/1.1 var(--display);margin:0 0 4px}.fontshow2{font:400 19px/1.45 var(--body);margin:0 0 4px}.fontname{font-size:14px;color:var(--soft);margin:0 0 20px}
-.swatches{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-radius:14px;overflow:hidden}
-.swatches div{min-height:150px;padding:12px;display:flex;flex-direction:column;justify-content:flex-end;font-size:13.5px;line-height:1.35}
-.swatches b{font:700 16px/1.25 var(--display)}
-@media(max-width:600px){.swatches{grid-template-columns:1fr}.swatches div{min-height:56px;height:auto;flex-direction:row;justify-content:space-between;align-items:center;gap:12px}}
-</style>
 <section class="view" id="about">
   <div class="head band"><div class="wrap"><div>
     <h1>About Meratoki</h1>
@@ -437,7 +260,7 @@ a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
     <div class="guide">
       <div>
         <h3>Logo</h3>
-        <img src="img/logo.webp" width="240" height="217" alt="Meratoki logo: a pink lotus above the name Meratoki in crimson capitals" style="display:block;width:min(100%,240px);height:auto;margin-bottom:16px">
+        <img src="img/brand/logo.webp" width="240" height="217" alt="Meratoki logo: a pink lotus above the name Meratoki in crimson capitals" style="display:block;width:min(100%,240px);height:auto;margin-bottom:16px">
       </div>
       <div>
         <h3>Colour palette</h3>
@@ -462,19 +285,6 @@ a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
 </section>
 
 <!-- ============ TEAM ============ -->
-<style>
-.teamhead{background-color:var(--moss)}
-.aprons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,32px)}
-figure{margin:0}.aprons .arch{aspect-ratio:3/4.2}.aprons img{width:100%;height:100%;object-fit:cover;object-position:top}
-figcaption{font-size:14.5px;color:var(--soft);margin-top:12px;text-align:center}
-.greens{display:flex;gap:20px;flex-wrap:wrap;margin:22px 0 0}
-.greens div{display:flex;align-items:center;gap:12px;font-size:15px}.greens i{width:48px;height:48px;border-radius:50%;display:block;box-shadow:0 0 0 1px var(--line)}
-.jacket{background:var(--plum) var(--wave);color:var(--ash)}
-.jacket .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
-.jacket .round{aspect-ratio:1;background:radial-gradient(circle,color-mix(in srgb,var(--blush) 22%,transparent),transparent 70%);display:grid;place-items:center;padding:6%}
-.jacket p{color:color-mix(in srgb,var(--ash) 86%,transparent)}.jacket figcaption{color:color-mix(in srgb,var(--ash) 72%,transparent)}
-@media(max-width:800px){.jacket .wrap{grid-template-columns:1fr}}
-</style>
 <section class="view" id="team">
   <div class="head band teamhead"><div class="wrap"><div>
     <h1>Our team</h1>
@@ -488,12 +298,12 @@ figcaption{font-size:14.5px;color:var(--soft);margin-top:12px;text-align:center}
       <div class="greens"><div><i style="background:#393313"></i>Dark Moss #393313</div><div><i style="background:#656839"></i>Sage #656839</div></div>
     </div>
     <div class="aprons">
-      <figure><div class="arch"><img src="img/apron-masculine.jpg" alt="Server wearing a long olive green apron over a dark shirt and trousers" loading="lazy"></div><figcaption>Apron, masculine style</figcaption></figure>
-      <figure><div class="arch"><img src="img/apron-feminine.jpg" alt="Server wearing a long olive green apron over a white blouse" loading="lazy"></div><figcaption>Apron, feminine style</figcaption></figure>
+      <figure><div class="arch"><img src="img/team/apron-masculine.jpg" alt="Server wearing a long olive green apron over a dark shirt and trousers" loading="lazy"></div><figcaption>Apron, masculine style</figcaption></figure>
+      <figure><div class="arch"><img src="img/team/apron-feminine.jpg" alt="Server wearing a long olive green apron over a white blouse" loading="lazy"></div><figcaption>Apron, feminine style</figcaption></figure>
     </div>
   </div></div>
   <div class="band jacket"><div class="wrap">
-    <figure><div class="round"><img src="img/chef-jacket.webp" alt="Back of a white chef jacket with a large lotus outline across the shoulders" loading="lazy"></div><figcaption>White chef jacket with the lotus on the back</figcaption></figure>
+    <figure><div class="round"><img src="img/team/chef-jacket.webp" alt="Back of a white chef jacket with a large lotus outline across the shoulders" loading="lazy"></div><figcaption>White chef jacket with the lotus on the back</figcaption></figure>
     <div>
       <h2>The kitchen</h2>
       <p>The chefs will wear a slightly different version of the uniform to distinguish kitchen staff while maintaining the same overall aesthetic. As for the chefs, they will wear white chef jackets with the logo on the back.</p>
@@ -515,122 +325,13 @@ figcaption{font-size:14.5px;color:var(--soft);margin-top:12px;text-align:center}
 
 </main>
 
-<style>
-.foot{background:var(--plum) var(--wave);color:var(--ash)}
-.foot .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px 48px;align-items:start}
-.foot .name-big{font:800 clamp(44px,6vw,72px)/1 var(--display);margin:0 0 12px}
-.foot .m{color:var(--blush);font:500 19px/1.4 var(--display);margin:0}
-.foot nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 24px}
-.foot nav a{text-decoration:none;padding:8px 0;color:color-mix(in srgb,var(--ash) 85%,transparent);font-size:15.5px}.foot nav a:hover{color:var(--ash)}
-.foot small{grid-column:1/-1;display:block;padding-top:24px;border-top:1px solid color-mix(in srgb,var(--ash) 14%,transparent);color:color-mix(in srgb,var(--ash) 68%,transparent);font-size:14px}
-@media(max-width:700px){.foot .wrap{grid-template-columns:1fr}}
-</style>
 <footer class="foot band"><div class="wrap">
   <div><p class="name-big">Meratoki</p><p class="m">A Moment of Peace, A Taste of Two Cultures.</p></div>
   <nav aria-label="Footer"><a href="#menu">Menu</a><a href="#experience">Experience</a><a href="#location">Location</a><a href="#about">About</a><a href="#team">Team</a></nav>
   <small>Greek-Japanese fusion near Syntagma Square, Athens. A restaurant concept for Grade 12 Restaurant and Hospitality.</small>
 </div></footer>
 
-<script>
-{
-const T = (t)=>`<div class="todo"><b>Still needed</b>${t}</div>`;
-const dishes = [
-  {sec:'appetizers', name:'Japanese Takoyaki', price:8.5, role:'Appetizer', img:'takoyaki.jpg',
-   desc:'Traditional Japanese street-food bites made from a savoury, dashi-seasoned batter filled with tender pieces of octopus, green onions, crispy tempura bits, and pickled ginger. Cooked until golden and lightly crispy on the outside, then drizzled with Japanese mayonnaise and sweet and savoury takoyaki sauce, finished with bonito flakes and dried seaweed.',
-   ing:['All-purpose flour','Eggs','Dashi (Japanese soup stock)','Soy sauce','Cooked octopus','Green onions','Tempura bits (tenkasu)','Pickled ginger (beni shoga)','Japanese mayonnaise (Kewpie)','Takoyaki sauce','Bonito flakes','Aonori (dried seaweed flakes)']},
-  {sec:'soups', name:'Japanese Miso Soup', price:5.5, role:'House soup', img:'miso-soup.jpg',
-   desc:'A warm and comforting Japanese soup made with a savoury miso and dashi broth, featuring soft cubes of silken tofu and delicate wakame seaweed, garnished with freshly chopped green onions. A light and flavourful traditional Japanese starter.',
-   ing:['Miso paste','Soft or silken tofu','Dried wakame seaweed','Green onions','Dashi (Japanese soup stock)','Kombu (dried kelp)','Bonito flakes (dried fish flakes)','Water']},
-  {sec:'soups', name:'Traditional Greek Salad', price:10.5, role:'Fresh salad', img:'greek-salad.jpg',
-   desc:'A refreshing Mediterranean salad featuring crisp cucumbers, juicy cherry tomatoes, green bell peppers, red onions, Kalamata olives, and feta cheese. Tossed in a homemade dressing of extra-virgin olive oil, red wine vinegar, garlic, and oregano, then finished with fresh mint leaves.',
-   ing:['Cucumber','Cherry tomatoes','Green bell pepper','Red onion','Kalamata olives','Feta cheese','Red wine vinegar','Garlic','Dried oregano','Salt and black pepper']},
-  {sec:'soups', name:'Greek Pasta Salad', price:11, role:'Pasta dish', img:'pasta-salad.jpg',
-   desc:'A refreshing Mediterranean pasta salad made with bow-tie pasta, crisp cucumbers, juicy cherry tomatoes, Kalamata olives, and red onions. Tossed in a light olive oil and red wine vinegar dressing with oregano and fresh dill, then topped with crumbled feta cheese.',
-   ing:null, ingNote:'The main ingredients list for the pasta salad.'},
-  {sec:'mains', name:'Greek Burger with Feta & Tzatziki', price:15.5, role:'Signature burger', img:'burger.jpg',
-   desc:'A juicy, Greek-seasoned beef patty blended with crumbled feta cheese, topped with creamy homemade tzatziki sauce, fresh lettuce, and sliced red onions, served on a toasted burger bun. A delicious combination of Mediterranean flavours.',
-   ing:['Ground beef','Feta cheese','Greek yogurt','Cucumber','Fresh dill','Garlic','Oregano','Red onion','Lettuce','Hamburger bun','Black pepper and salt']},
-  {sec:'mains', name:'Japanese Chicken Curry', price:14.5, role:'Gluten-free option', tags:['gf'], img:'curry.jpg',
-   desc:'A comforting Japanese-style curry featuring tender pieces of chicken breast, potatoes, carrots, onions, and celery simmered in a rich, mildly sweet curry sauce. Seasoned with aromatic Japanese spices, garlic, and ginger, then served over fluffy white rice for a warm and satisfying meal.',
-   ing:['Chicken breast','Potatoes','Carrots','Onions','Celery','Garlic','Fresh ginger','Japanese curry powder','Garam masala','Rice flour','Unsalted butter','Chicken stock','Gluten-free soy sauce (or tamari)','Grated sweet apple','Vegetable oil','Cayenne pepper (optional)','Salt and black pepper','White rice (for serving)']},
-  {sec:'mains', name:'Greek Stuffed Chicken', price:16.5, role:'Keto option', tags:['keto'], img:'stuffed-chicken.jpg',
-   desc:'Tender, oven-baked chicken breasts filled with a savoury Mediterranean mixture of fresh spinach, juicy tomatoes, red onions, garlic, and crumbled feta cheese. Drizzled with olive oil and seasoned with aromatic herbs for a delicious and flavourful Greek-inspired dish.',
-   ing:['Boneless, skinless chicken breasts','Fresh spinach','Tomatoes (cherry or regular)','Feta cheese','Red onion','Fresh garlic','Olive oil','Salt','Fresh dill (optional)','Dried oregano (optional)']},
-  {sec:'mains', name:'Greek Spanakorizo (Spinach Rice)', price:12, role:'Vegan option', tags:['vegan'], img:'spanakorizo.jpg',
-   desc:'A traditional Greek comfort dish made with tender medium-grain rice and fresh spinach, sautéed with garlic, onions, and tomato paste. Seasoned with aromatic dill, mint, and fresh lemon juice, then finished with crumbled vegan feta for a creamy and tangy touch.',
-   ing:['Medium-grain rice (such as Arborio)','Fresh baby spinach','Yellow onion','Extra-virgin olive oil','Fresh lemon juice','Garlic','Tomato paste','Dried mint','Dried dill','Vegan feta substitute','Salt and black pepper']},
-  {sec:'kids', name:'Japanese Onigiri (Rice Balls)', price:7.5, role:'Kids’ meal', img:'onigiri.jpg',
-   desc:'Traditional Japanese rice balls made with tender, lightly salted Japanese short-grain rice, shaped into bite-sized triangles and wrapped in crisp nori seaweed. Filled with your choice of savoury tuna mayonnaise, seasoned salmon, or tangy pickled plum for a delicious and convenient Japanese snack.',
-   ing:['Japanese short-grain rice (sushi rice)','Nori (dried seaweed)','Salt','Water','Tuna (optional filling)','Japanese mayonnaise (optional filling)','Salmon (optional filling)','Umeboshi (Japanese pickled plum, optional filling)','Soy sauce (optional seasoning)']},
-  {sec:'desserts', name:'Japanese Purin (Custard Pudding)', price:6.5, role:'Dessert', img:'purin.jpg',
-   desc:'A traditional Japanese dessert featuring smooth, silky egg custard topped with a rich golden caramel sauce. Gently steamed to create a delicate, creamy texture and served chilled for a light and sweet finish.',
-   ing:['Whole milk','Eggs','Granulated white sugar','Vanilla extract','Water (for caramel sauce)','Hot water (for caramel sauce)','Cherry (on top)','Cream (on top)']},
-  {sec:'drinks', name:'Greek Vyssinatha (Cherry Cordial)', price:4.5, role:'Signature drink', tags:['nonalc'], img:'vyssinatha.jpg',
-   desc:'A refreshing traditional Greek cherry drink made with sweet and tangy sour cherry syrup, blended with cold water and served chilled. Its vibrant red colour and naturally fruity flavour make it a refreshing Mediterranean beverage.',
-   ing:['Sour cherry syrup (from cherry spoon sweets)','Cold water','Ice cubes']}
-];
-const TAG = {gf:'<span class="tag">GF</span>', keto:'<span class="tag keto">Keto</span>', vegan:'<span class="tag vegan">Vegan</span>', nonalc:'<span class="tag nonalc">Non-alcoholic</span>'};
-const priceTag = d => d.price != null ? `<span class="price">€${d.price.toFixed(2)}</span>` : '<span class="price tbc">Price to come</span>';
-const row = d => `
-  <article class="item">
-    ${d.img ? `<div class="ph"><img src="img/${d.img}" alt="${d.name}" loading="lazy"></div>` : `<div class="ph nophoto">${d.photoNote} to come</div>`}
-    <div>
-      <div class="ihead"><h3>${d.name}</h3><i></i>${priceTag(d)}</div>
-      ${d.role ? `<p class="role">${d.role}</p>` : '<div style="height:12px"></div>'}
-      ${d.tags ? `<div class="tags">${d.tags.map(t=>TAG[t]).join('')}</div>` : ''}
-      ${d.desc ? `<p>${d.desc}</p>` : T(d.descNote)}
-      ${d.ing ? `<p class="ing"><b>Main ingredients:</b> ${d.ing.join(', ')}</p>` : T(d.ingNote)}
-      ${d.note ? T(d.note) : ''}
-    </div>
-  </article>`;
-for (const box of document.querySelectorAll('[data-sec]')) {
-  box.innerHTML = dishes.filter(d=>d.sec===box.dataset.sec).map(row).join('');
-}
-
-/* navigation state */
-const views = ['home','menu','experience','location','about','team'];
-const links = document.querySelectorAll('.nav a');
-const burger = document.getElementById('burger');
-const setNav = open => { document.body.classList.toggle('navopen', open); burger.setAttribute('aria-expanded', open); burger.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation'); };
-burger.addEventListener('click', () => setNav(!document.body.classList.contains('navopen')));
-document.getElementById('nav').addEventListener('click', e => { if (e.target.closest('a')) setNav(false); });
-addEventListener('keydown', e => { if (e.key === 'Escape') setNav(false); });
-let last = null;
-function sync(){
-  const h = location.hash.slice(1);
-  const el = h && document.getElementById(h);
-  const v = el ? (el.closest('.view')?.id || 'home') : 'home';
-  links.forEach(a => a.getAttribute('href') === '#'+v ? a.setAttribute('aria-current','page') : a.removeAttribute('aria-current'));
-  if (views.includes(h) && last !== null && last !== v) window.scrollTo(0,0);
-  last = v; setNav(false);
-}
-addEventListener('hashchange', sync); sync();
-
-/* menu chips follow the section on screen */
-const chips = [...document.querySelectorAll('#chips a')];
-const secs = chips.map(a => document.getElementById(a.getAttribute('href').slice(1)));
-const chipObs = new IntersectionObserver(entries => {
-  for (const en of entries) if (en.isIntersecting) {
-    const i = secs.indexOf(en.target);
-    chips.forEach((c,j) => c.classList.toggle('on', j === i));
-    const bar = chips[i].parentElement; bar.scrollTo({left: chips[i].offsetLeft - 20, behavior:'smooth'});
-  }
-}, {rootMargin:'-140px 0px -60% 0px'});
-secs.forEach(s => chipObs.observe(s));
-
-/* embedded map: the Claude preview blocks other sites, so only embed elsewhere (GitHub Pages, local files) */
-if (!/claude/i.test(location.hostname)) {
-  const box = document.getElementById('mapbox');
-  box.classList.add('live');
-  box.innerHTML = '<iframe title="Map with a pin on Leof. Vasilissis Amalias, by Syntagma Square, Athens" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.openstreetmap.org/export/embed.html?bbox=23.7304%2C37.9717%2C23.7404%2C37.9771&amp;layer=mapnik&amp;marker=37.9744%2C23.73535"></iframe>';
-}
-
-/* dish strip on the home page */
-const strip = document.getElementById('strip');
-const step = dir => { const card = strip.querySelector('a'); strip.scrollBy({left: dir * (card.offsetWidth + 16), behavior:'smooth'}); };
-document.querySelectorAll('.arrows button').forEach(b => b.addEventListener('click', () => step(+b.dataset.dir)));
-strip.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); step(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); } });
-}
-</script>
+<script src="js/menu.js"></script>
+<script src="js/site.js"></script>
 </body>
 </html>
