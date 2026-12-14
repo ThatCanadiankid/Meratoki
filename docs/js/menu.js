@@ -1,6 +1,6 @@
 /* Meratoki menu.
    To change a dish, edit its entry in `dishes`: sec (menu section), name, price (euros),
-   role, tags (gf, keto, vegan, nonalc), img (a file in img/food/), desc and ing (main ingredients).
+   role, tags (gf, keto, vegan, veganopt, nonalc), veganOption (how the vegan version differs), img (a file in img/food/), desc and ing (main ingredients).
    The rest of this file draws each dish into the matching [data-sec] box on the menu page. */
 {
 const T = (t)=>`<div class="todo"><b>Still needed</b>${t}</div>`;
@@ -11,10 +11,10 @@ const dishes = [
   {sec:'soups', name:'Japanese Miso Soup', price:5.5, role:'House soup', img:'miso-soup.jpg',
    desc:'A warm and comforting Japanese soup made with a savoury miso and dashi broth, featuring soft cubes of silken tofu and delicate wakame seaweed, garnished with freshly chopped green onions. A light and flavourful traditional Japanese starter.',
    ing:['Miso paste','Soft or silken tofu','Dried wakame seaweed','Green onions','Dashi (Japanese soup stock)','Kombu (dried kelp)','Bonito flakes (dried fish flakes)','Water']},
-  {sec:'soups', name:'Traditional Greek Salad', price:10.5, role:'Fresh salad', img:'greek-salad.jpg',
+  {sec:'soups', name:'Traditional Greek Salad', price:10.5, role:'Fresh salad', tags:['veganopt'], veganOption:'Made with a vegan feta substitute instead of feta.', img:'greek-salad.jpg',
    desc:'A refreshing Mediterranean salad featuring crisp cucumbers, juicy cherry tomatoes, green bell peppers, red onions, Kalamata olives, and feta cheese. Tossed in a homemade dressing of extra-virgin olive oil, red wine vinegar, garlic, and oregano, then finished with fresh mint leaves.',
    ing:['Cucumber','Cherry tomatoes','Green bell pepper','Red onion','Kalamata olives','Feta cheese','Red wine vinegar','Garlic','Dried oregano','Salt and black pepper']},
-  {sec:'soups', name:'Greek Pasta Salad', price:11, role:'Pasta dish', img:'pasta-salad.jpg',
+  {sec:'soups', name:'Greek Pasta Salad', price:11, role:'Pasta dish', tags:['veganopt'], veganOption:'Made with a vegan feta substitute instead of feta.', img:'pasta-salad.jpg',
    desc:'A refreshing Mediterranean pasta salad made with bow-tie pasta, crisp cucumbers, juicy cherry tomatoes, Kalamata olives, and red onions. Tossed in a light olive oil and red wine vinegar dressing with oregano and fresh dill, then topped with crumbled feta cheese.',
    ing:['Farfalle (bow-tie) pasta','Feta cheese','Kalamata olives','Cherry tomatoes','Cucumber','Red onion','Extra-virgin olive oil','Red wine vinegar','Dried oregano','Garlic powder','Fresh dill','Salt and black pepper']},
   {sec:'mains', name:'Greek Burger with Feta & Tzatziki', price:15.5, role:'Signature burger', img:'burger.jpg',
@@ -39,7 +39,7 @@ const dishes = [
    desc:'A refreshing traditional Greek cherry drink made with sweet and tangy sour cherry syrup, blended with cold water and served chilled. Its vibrant red colour and naturally fruity flavour make it a refreshing Mediterranean beverage.',
    ing:['Sour cherry syrup (from cherry spoon sweets)','Cold water','Ice cubes']}
 ];
-const TAG = {gf:'<span class="tag">GF</span>', keto:'<span class="tag keto">Keto</span>', vegan:'<span class="tag vegan">Vegan</span>', nonalc:'<span class="tag nonalc">Non-alcoholic</span>'};
+const TAG = {gf:'<span class="tag">GF</span>', keto:'<span class="tag keto">Keto</span>', vegan:'<span class="tag vegan">Vegan</span>', veganopt:'<span class="tag vegan">Vegan option</span>', nonalc:'<span class="tag nonalc">Non-alcoholic</span>'};
 const priceTag = d => d.price != null ? `<span class="price">€${d.price.toFixed(2)}</span>` : '<span class="price tbc">Price to come</span>';
 const row = d => `
   <article class="item">
@@ -50,6 +50,7 @@ const row = d => `
       ${d.tags ? `<div class="tags">${d.tags.map(t=>TAG[t]).join('')}</div>` : ''}
       ${d.desc ? `<p>${d.desc}</p>` : T(d.descNote)}
       ${d.ing ? `<p class="ing"><b>Main ingredients:</b> ${d.ing.join(', ')}</p>` : T(d.ingNote)}
+      ${d.veganOption ? `<p class="ing vopt"><b>Vegan option:</b> ${d.veganOption}</p>` : ''}
       ${d.note ? T(d.note) : ''}
     </div>
   </article>`;

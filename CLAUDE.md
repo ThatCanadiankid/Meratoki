@@ -34,7 +34,7 @@ This picks up from an earlier Claude chat that built and restyled the site. A pr
 ## How the site works
 - **Six pages in `index.html`**, switched by the URL hash with CSS only: each page is a `<section class="view" id="...">` (`home`, `menu`, `experience`, `location`, `about`, `team`). The old Our space page (`#space`) was cut at Bob's request; old `#space` links fall back to Home. `.view:is(:target,:has(:target))` shows the current one, and Home shows when no hash matches. Links inside a page (e.g. `#mains`) keep their page open via `:has(:target)`.
 - **Scripts**: `menu.js` renders the menu from the `dishes` array into the `[data-sec]` boxes; `site.js` sets `aria-current` on the nav, runs the phone menu (`#burger`), highlights the sticky menu section chips with an IntersectionObserver, drives the home page dish strip, and adds the map iframe.
-- **Menu data** (`js/menu.js`): each dish in `dishes` has `sec`, `name`, `role`, `tags` (`gf`, `keto`, `vegan`, `nonalc`), `img`, `desc`, `ing`. A `null` value plus a `...Note` field renders a "Still needed" box. `price` is a number in euros; `priceTag(d)` renders it as `€0.00`, or "Price to come" when it's missing. Claude set the prices at Bob's request (Athens city-centre levels), so Moxie may want to adjust them.
+- **Menu data** (`js/menu.js`): each dish in `dishes` has `sec`, `name`, `role`, `tags` (`gf`, `keto`, `vegan`, `veganopt`, `nonalc`), `img`, `desc`, `ing`, and optionally `veganOption` (a line saying how the vegan version differs; pair it with the `veganopt` tag). A `null` value plus a `...Note` field renders a "Still needed" box. `price` is a number in euros; `priceTag(d)` renders it as `€0.00`, or "Price to come" when it's missing. Claude set the prices at Bob's request (Athens city-centre levels), so Moxie may want to adjust them.
 - **Placeholders** all share one look: dashed Blush border with a "Still needed" label (`.todo`, `.nophoto`, `.price.tbc`). Search `index.html` and `js/menu.js` for "Still needed" and "to come" to find them all.
 - **Map** (`js/site.js`): an OpenStreetMap embed injected into `#mapbox`, skipped when the hostname contains "claude" (the Claude preview blocks other sites). The pin is on Leof. Vasilissis Amalias (37.9744, 23.73535), on the avenue itself just south of Syntagma Square by the Xenofontos junction, not on any existing building. To move it, change `marker=` and the `bbox=` around it in the iframe `src`, and the "Open a larger map" link in `index.html`.
 
@@ -56,6 +56,7 @@ This picks up from an earlier Claude chat that built and restyled the site. A pr
 - **Keto option**: Greek Stuffed Chicken (text from Bob), in Mains. The Japanese Chicken Curry is the gluten-free option only.
 - **Vegan option**: Spanakorizo, with Bob's recipe change from feta to a vegan feta substitute.
 - **Kids' meal**: Onigiri.
+- **Vegan options** (Bob): the Greek salad and Greek pasta salad keep feta as standard and can be ordered with a vegan feta substitute instead. Everything else in both is already vegan.
 - **Purin description** and **pasta salad ingredients**: from Bob.
 - **Street**: Leof. Vasilissis Amalias.
 - **Photos**: every dish has one. Bob sent the takoyaki, stuffed chicken and Greek salad photos; the salad (a class photo) is cropped to the bowl. All three were resized to 900px and saved without metadata.
