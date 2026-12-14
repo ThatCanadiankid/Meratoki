@@ -33,6 +33,7 @@ a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
 .nav a{text-decoration:none;padding:12px 13px;font-size:15px;color:color-mix(in srgb,var(--ash) 78%,transparent);position:relative}
 .nav a:hover{color:var(--ash)}.nav a[aria-current=page]{color:var(--ash)}
 .nav a[aria-current=page]::after{content:"";position:absolute;left:50%;bottom:4px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--blush)}
+.navcontact{display:none}
 .burger{display:none;margin-inline-start:auto;width:48px;height:48px;border:0;background:none;color:var(--ash);cursor:pointer;padding:12px;margin-right:-12px}
 .burger span{display:block;height:1.5px;background:currentColor;margin:6px 0;transition:transform .3s,opacity .3s}
 .navopen .burger span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}.navopen .burger span:nth-child(2){opacity:0}.navopen .burger span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
@@ -43,6 +44,8 @@ a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
   .nav a{font:700 30px/1.2 var(--display);color:var(--ash);padding:14px 4px;border-bottom:1px solid color-mix(in srgb,var(--ash) 12%,transparent)}
   .nav a[aria-current=page]{color:var(--blush)}.nav a[aria-current=page]::after{display:none}
   .navopen{overflow:hidden}
+  .navcontact{display:block;margin:auto 4px 0;padding-top:32px;font-size:15.5px;line-height:1.9;color:color-mix(in srgb,var(--ash) 80%,transparent)}
+  .nav .navcontact a{font:inherit;padding:0;color:var(--ash);border-bottom:1px solid color-mix(in srgb,var(--blush) 60%,transparent)}
 }
 @media(max-width:600px){.top{height:60px;padding:0 20px}.nav{inset:60px 0 0}.brand{font-size:22px}}
 

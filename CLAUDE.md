@@ -60,7 +60,7 @@ Nothing: every rubric item on the site is filled in (restaurant design is a sepa
 - **Purin description** and **pasta salad ingredients**: from Bob.
 - **Street**: Leof. Vasilissis Amalias.
 - **Future development potential**: Claude's draft, approved by Bob, in the Location rationale, with two added sources (Elliniko Metro's Line 4A leaflet, Proto Thema 23 July 2026).
-- **Contact**: info@meratoki.gr and 1-800-555-0123 (a fictional number from the 555-01xx range, at Bob's request for a fake 1-800 number), in the footer (under the address) and under the address on the Location page.
+- **Contact**: info@meratoki.gr and 1-800-555-0123 (a fictional number from the 555-01xx range, at Bob's request for a fake 1-800 number), in the footer (under the address), at the bottom of the phone menu (`.navcontact`, hidden above 940px), and under the address on the Location page.
 - **Photos**: every dish has one. Bob sent the takoyaki, stuffed chicken and Greek salad photos; the salad (a class photo) is cropped to the bowl. All three were resized to 900px and saved without metadata.
 
 ## Review notes (settled, don't raise again)
